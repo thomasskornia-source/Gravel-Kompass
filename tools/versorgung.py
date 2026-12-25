@@ -27,6 +27,8 @@ def art(t):
         return None
     if t.get("tourism") in ("hotel", "guest_house", "hostel"):
         return "bett"
+    if t.get("shop") and re.search(r"shisha|hookah|vape|tabak", t.get("name", ""), re.I):
+        return None
     if t.get("shop") in ("supermarket", "convenience", "bakery"):
         return "laden"
     if t.get("shop") == "bicycle" or t.get("amenity") == "bicycle_repair_station":

@@ -5,7 +5,7 @@ name: GPX-Dateien erzeugen
 on:
   push:
     branches: [main]
-    paths: ["data/tours/**", "tools/gpx-export.py", "tools/versorgung.py"]
+    paths: ["data/tours/**", "tools/gpx-export.py", "tools/versorgung.py", "tools/roadbook.py"]
   workflow_dispatch:
 
 permissions:
@@ -25,9 +25,13 @@ jobs:
       - run: python3 tools/versorgung.py
         continue-on-error: true
         timeout-minutes: 25
+      # Druckbares Roadbook (PDF) je Tour
+      - run: pip install -q reportlab pillow && python3 tools/roadbook.py
+        continue-on-error: true
+        timeout-minutes: 15
       - name: Hochladen
         run: |
-          git add data/gpx data/versorgung
+          git add data/gpx data/versorgung data/roadbook
           if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
           git config user.name "gravel-kompass-bot"
           git config user.email "gravel-kompass-bot@users.noreply.github.com"
