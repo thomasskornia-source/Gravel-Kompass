@@ -93,6 +93,11 @@
   .surf-leg button i{width:9px;height:9px;border-radius:2px;display:inline-block;}
   .surf-leg button.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);}
   .surf-leg button span{color:var(--ink-soft);}
+  .supply{padding:12px 18px 0;}
+  .supply .surf-leg{margin-top:4px;}
+  .supply .surf-leg button{padding:6px 11px;}
+  .supply-pin{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid var(--pin);font-size:13px;line-height:1;box-shadow:0 1px 3px rgba(0,0,0,.35);}
+  .stage-supply{grid-column:2 / 4;font-size:12.5px;color:var(--ink-soft);}
   .elev .elev-lbl{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-soft);font-variant-numeric:tabular-nums;}
   .route-status{font-size:12.5px;color:var(--ink-soft);padding:8px 18px 0;min-height:1.5em;}
   .stats{display:flex;gap:22px;flex-wrap:wrap;padding:12px 18px;}
@@ -547,6 +552,51 @@
     return sr;
   }
 
+  // ---------- Supplies along the route (data/versorgung/<id>.json, made by tools/versorgung.py from OpenStreetMap) ----------
+  var SUPPLY = [["wasser","💧","Wasser","Trinkwasser","#2F6FAB"],["laden","🛒","Läden","Laden","#46613C"],["bett","🛏️","Betten","Unterkunft am Etappenziel","#8E44AD"],
+    ["bahn","🚆","Bahn","Bahnhof","#5B6553"],["rad","🔧","Rad","Radladen / Reparatur","#C1501E"],["schutz","🛖","Schutz","Unterstand","#B08A1E"]];
+  function hoursDe(h){
+    return h.replace(/\bTu\b/g,"Di").replace(/\bWe\b/g,"Mi").replace(/\bTh\b/g,"Do").replace(/\bSu\b/g,"So").replace(/\bPH\b/g,"Feiertag").replace(/\b(off|closed)\b/g,"zu").replace(/\s*;\s*/g,"; ");
+  }
+  function kmDe(v){ return v.toFixed(1).replace(".", ","); }
+  function attachSupply(tour, el, state){
+    fetchJson("data/versorgung/" + encodeURIComponent(tour.id) + ".json", 20000).then(function(data){
+      if (CURRENT !== state || data.etappen.length !== tour.etappen.length) return;
+      var multi = tour.etappen.length > 1, layers = {}, count = {};
+      data.etappen.forEach(function(e, i){
+        e.punkte.forEach(function(p){
+          var def = SUPPLY.filter(function(d){ return d[0] === p[0]; })[0];
+          if (!def) return;
+          count[p[0]] = (count[p[0]] || 0) + 1;
+          var where = (multi ? "Etappe " + (i+1) + ", " : "") + (p[0] === "bett" ? "am Ziel" : "km " + kmDe(p[4])) + " · " + (p[5] < 50 ? "direkt an der Strecke" : p[5] + " m " + (p[0] === "bett" ? "vom Ziel" : "abseits"));
+          (layers[p[0]] = layers[p[0]] || L.layerGroup()).addLayer(
+            L.marker([p[1], p[2]], {title: p[3] || def[3], icon: L.divIcon({className: "", iconSize: [26, 26], html: '<span class="supply-pin" style="--pin:' + def[4] + '">' + def[1] + '</span>'})})
+              .bindPopup("<b>" + esc(p[3] || def[3]) + "</b><br>" + where + (p[6] ? "<br>" + esc(hoursDe(p[6])) : "") +
+                '<br><a href="https://www.google.com/maps/search/?api=1&query=' + p[1] + "," + p[2] + '" target="_blank" rel="noopener">In Google Maps</a>'));
+        });
+        var gap = e.luecke[1] - e.luecke[0], row = el.querySelectorAll("[data-stage-supply]")[i];
+        if (gap >= 15){
+          row.textContent = "🛒 Längstes Stück ohne Laden: " + Math.round(gap) + " km, ab km " + Math.round(e.luecke[0]);
+          row.hidden = false;
+        }
+      });
+      var box = el.querySelector("[data-supply]");
+      var shown = SUPPLY.filter(function(d){ return count[d[0]]; });
+      if (!shown.length) return;
+      box.innerHTML = '<div class="surf-leg" role="group" aria-label="Versorgung auf der Karte zeigen">' + shown.map(function(d){
+        return '<button type="button" data-kind="' + d[0] + '" aria-pressed="false">' + d[1] + " " + d[2] + " <span>" + count[d[0]] + "</span></button>";
+      }).join("") + "</div>";
+      box.hidden = false;
+      box.querySelectorAll("[data-kind]").forEach(function(b){
+        b.addEventListener("click", function(){
+          var l = layers[b.getAttribute("data-kind")], on = !state.map.hasLayer(l);
+          if (on) l.addTo(state.map); else l.remove();
+          b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+      });
+    }).catch(function(){}); // no file yet: the tour simply shows no supplies
+  }
+
   // Small elevation profile below the map (BRouter delivers the height as 3rd coordinate)
   function elevProfile(results){
     var W = 600, H = 64, pts = [], d = 0, stageAt = [];
@@ -664,6 +714,7 @@
       '<div class="map" id="' + mapId + '"></div>' +
       '<div class="elev" data-elev hidden></div>' +
       '<div class="surf" data-surf hidden></div>' +
+      '<div class="supply" data-supply hidden></div>' +
       '<div class="route-status" data-status>Berechne Route auf echten Wegen …</div>' +
       '<div class="stats">' +
         '<div class="stat"><b data-km>–</b><span>km gesamt</span></div>' +
@@ -704,6 +755,7 @@
         '<div class="stage-title">' + esc(e.von) + ' → ' + esc(e.nach) + '</div>' +
         '<div class="stage-meta" data-stage-meta>ca. ' + (e.hmPlan||0) + ' Hm</div>' +
         '<div class="stage-text">' + esc(e.text||"") + '</div>' +
+        '<div class="stage-supply" data-stage-supply hidden></div>' +
         '<div class="stage-gpx"><button type="button" data-gpx="' + esc(gpxUrl(tour.etappen.length > 1 ? tour.id + "-etappe-" + (i+1) : tour.id)) + '" data-title="' + esc(tour.title + " – Etappe " + (i+1)) + '">GPX Etappe ' + (i+1) + '</button></div>';
       stagesEl.appendChild(row);
     });
@@ -732,6 +784,8 @@
     var mapState = {map: map, bounds: L.latLngBounds(allPts)};
     CURRENT = mapState;
     map.fitBounds(mapState.bounds, {padding:[20,20]});
+
+    attachSupply(tour, el, mapState);
 
     // Stage endpoints
     tour.etappen.forEach(function(e, i){

@@ -15,6 +15,7 @@ Persönliches Planungstool für mehrtägige Gravel-Touren, gemeinsam mit Claude 
 - `data/spuren/<id>.json` – feste Spur aus einer eigenen Aufzeichnung (Tourfeld `"spur"`); Karte, Höhenprofil, km/Hm und GPX nutzen sie statt Routing, die Prüfwerkzeuge bauen solche Touren nicht um
 - `tools/spur-import.py` – übernimmt eine GPX-Aufzeichnung als Spur: `python3 tools/spur-import.py <datei.gpx> <tour-id> --orte`
 - `tools/gpx-export.py` – feste GPX-Dateien je Tour/Etappe unter `data/gpx/` (läuft automatisch als GitHub-Aktion, wenn sich eine Tour ändert)
+- `tools/versorgung.py` – Wasser, Läden, Unterkünfte am Etappenziel, Bahnhöfe, Radläden und Unterstände entlang der Strecke (OpenStreetMap) unter `data/versorgung/`; läuft in derselben GitHub-Aktion nach dem GPX-Export
 - `tools/routen-check.py` – Qualitäts-Check einer Tour (FEHLER: Lücken über 1 km, Fähren/Wasser, Wegpunkte über 1 km vom Ort; dazu Stichstrecken, Privatgrund, Campingplätze, Hauptstraßen, Radrouten-Anteil); `tools/stichstrecken-check.py` wird davon genutzt
 - `data/sources.json` – Quellen-Datenbank für die Recherche
 - `data/requests.json` – bisherige Tour-Anfragen

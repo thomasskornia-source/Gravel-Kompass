@@ -5,7 +5,7 @@ name: GPX-Dateien erzeugen
 on:
   push:
     branches: [main]
-    paths: ["data/tours/**", "tools/gpx-export.py"]
+    paths: ["data/tours/**", "tools/gpx-export.py", "tools/versorgung.py"]
   workflow_dispatch:
 
 permissions:
@@ -21,9 +21,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/gpx-export.py
+      # Wasser, Läden, Unterkünfte … entlang der Strecke; fällt der Kartenserver aus, holt es der nächste Lauf nach
+      - run: python3 tools/versorgung.py
+        continue-on-error: true
+        timeout-minutes: 25
       - name: Hochladen
         run: |
-          git add data/gpx
+          git add data/gpx data/versorgung
           if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
           git config user.name "gravel-kompass-bot"
           git config user.email "gravel-kompass-bot@users.noreply.github.com"
