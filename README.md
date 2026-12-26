@@ -26,6 +26,8 @@ Neue Anfragen, Kommentare und Quellen-Vorschläge: Die Formulare schreiben über
 „Gravel Kompass Eingang“. Das Apps Script (`apps-script/eingang-ausloeser.gs`) prüft den Zugangscode (Skripteigenschaft
 `ZUGANGSCODE`, Admin-Code `ADMIN_CODE`), trägt `ok`/`admin`/`gesperrt` ein und startet bei Freigabe sofort die
 Claude-Routine (höchstens 20 Läufe pro Tag; Schlüssel nur in der Skripteigenschaft `ROUTINE_TOKEN`).
+Screenshots zu Anfragen/Kommentaren nimmt ein eigenes Apps Script an (`apps-script/bild-upload.gs`, Web-App-Adresse als
+`UPLOAD_URL` in `index.html`; leer = Funktion aus) und legt sie privat in Drive unter „Gravel Kompass Bilder“ ab.
 Push-Mitteilungen: neues Gerät in der App unter „Mitteilungen“ (Fußzeile) → Code ins Secret `PUSH_SUBSCRIPTIONS`.
 
 Ablauf zum Abarbeiten von Anfragen und Kommentaren: siehe `ABLAUF.md`.

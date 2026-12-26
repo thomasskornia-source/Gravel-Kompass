@@ -239,6 +239,12 @@
   .tile-body h3{font-size:19px;line-height:1.15;}
   .back{display:inline-block;margin-bottom:12px;font-family:'Big Shoulders',sans-serif;font-weight:600;font-size:15px;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;}
   .empty{color:var(--ink-soft);font-style:italic;}
+  .pics{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}
+  .pic-add{font:inherit;font-size:14px;color:var(--moss-deep);background:var(--surface);border:1px dashed var(--moss);border-radius:8px;padding:10px 14px;cursor:pointer;}
+  .pic-add:disabled{opacity:.6;cursor:default;}
+  .pic{position:relative;width:64px;height:64px;}
+  .pic img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block;}
+  .pic button{position:absolute;top:-10px;right:-10px;width:30px;height:30px;border-radius:50%;border:2px solid var(--surface);background:var(--ink);color:var(--paper);font-size:16px;line-height:1;padding:0;cursor:pointer;}
   .linkish{font:inherit;font-size:13px;background:none;border:none;padding:0;color:var(--moss-deep);text-decoration:underline;cursor:pointer;}
   /* Comments */
   .comments{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:12px;}
@@ -776,6 +782,7 @@
       '</div>';
     container.appendChild(el);
     fillCodes(el);
+    setupPics(el.querySelector("[data-comment]"), el.querySelector("#c-text"));
 
     var stagesEl = el.querySelector("[data-stages]");
     tour.etappen.forEach(function(e, i){
@@ -977,7 +984,96 @@
     fillCodes();
     return v;
   }
-  function sendToInbox(typ, name, tour, text, title, out, form, code){
+  // ---------- Screenshots: shrunk to JPEG in the browser (this also drops location data), stored in Thomas's Google
+  // Drive by the Apps Script apps-script/bild-upload.gs; the message only carries the link. Empty URL = feature off.
+  var UPLOAD_URL = "";
+  var MAX_PICS = 3;
+  function setupPics(form, textarea){
+    if (!UPLOAD_URL) return;
+    var pics = form._pics = [], box = document.createElement("div");
+    box.className = "pics";
+    box.innerHTML = '<button type="button" class="pic-add">📎 Screenshot</button><input type="file" accept="image/*" multiple hidden>';
+    textarea.closest(".field").insertAdjacentElement("afterend", box);
+    var add = box.querySelector(".pic-add"), input = box.querySelector("input");
+    function draw(){
+      box.querySelectorAll(".pic").forEach(function(x){ x.remove(); });
+      pics.forEach(function(p, i){
+        var d = document.createElement("div"); d.className = "pic";
+        d.innerHTML = '<img alt="Bild ' + (i+1) + '"><button type="button" aria-label="Bild ' + (i+1) + ' entfernen">×</button>';
+        d.querySelector("img").src = p.url;
+        d.querySelector("button").addEventListener("click", function(){ pics.splice(pics.indexOf(p), 1); draw(); });
+        box.insertBefore(d, add);
+      });
+      add.hidden = pics.length >= MAX_PICS;
+      add.textContent = pics.length ? "📎 Noch eins" : "📎 Screenshot";
+      add.disabled = false;
+    }
+    async function take(files){
+      add.disabled = true; add.textContent = "Moment …";
+      var bad = false;
+      for (var i = 0; i < files.length && pics.length < MAX_PICS; i++){
+        try{ pics.push({url: await shrink(files[i])}); }catch(e){ bad = true; }
+      }
+      draw();
+      if (bad) add.textContent = "Bild nicht lesbar – anderes wählen";
+    }
+    add.addEventListener("click", function(){ input.click(); });
+    input.addEventListener("change", function(){ var f = Array.from(input.files); input.value = ""; if (f.length) take(f); });
+    textarea.addEventListener("paste", function(ev){
+      var f = Array.from(ev.clipboardData && ev.clipboardData.files || []).filter(function(x){ return /^image\//.test(x.type); });
+      if (f.length){ ev.preventDefault(); take(f); }
+    });
+    form._clearPics = function(){ pics.length = 0; draw(); };
+  }
+  function shrink(file){
+    return new Promise(function(ok, fail){
+      var u = URL.createObjectURL(file), img = new Image();
+      img.onload = function(){
+        URL.revokeObjectURL(u);
+        // long phone screenshots stay readable: limit the total area, not only the longer side
+        var w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, 2400 / Math.max(w, h), Math.sqrt(2200000 / (w * h)));
+        var c = document.createElement("canvas"); c.width = Math.max(1, Math.round(w * k)); c.height = Math.max(1, Math.round(h * k));
+        var x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height);
+        var d = c.toDataURL("image/jpeg", .82);
+        if (d.length > 2500000) d = c.toDataURL("image/jpeg", .55);
+        if (d.indexOf("data:image/jpeg") === 0) ok(d); else fail(new Error("jpeg"));
+      };
+      img.onerror = function(){ URL.revokeObjectURL(u); fail(new Error("image")); };
+      img.src = u;
+    });
+  }
+  async function uploadPics(pics, code, out){
+    for (var i = 0; i < pics.length; i++){
+      if (pics[i].id) continue; // already stored by an earlier try
+      out.textContent = pics.length > 1 ? "Bild " + (i+1) + " von " + pics.length + " wird hochgeladen …" : "Bild wird hochgeladen …";
+      var ctrl = new AbortController(), t = setTimeout(function(){ ctrl.abort(); }, 90000), j;
+      try{
+        // plain text body: no CORS preflight, which Apps Script cannot answer
+        var r = await fetch(UPLOAD_URL, {method: "POST", body: JSON.stringify({code: code, bild: pics[i].url.split(",")[1]}), signal: ctrl.signal});
+        j = await r.json();
+      }finally{ clearTimeout(t); }
+      if (!/^[\w-]{10,}$/.test(j.id || "")){ var e = new Error("upload"); e.reason = j.fehler; throw e; }
+      pics[i].id = j.id;
+    }
+    return "\n\n" + pics.map(function(p, i){ return "Bild " + (i+1) + ": https://drive.google.com/file/d/" + p.id + "/view"; }).join("\n");
+  }
+  // Pictures first, then the message with their links
+  async function sendToInbox(typ, name, tour, text, title, out, form, code){
+    var f = out.closest("form"), pics = f && f._pics || [];
+    if (!pics.length){ sendMessage(typ, name, tour, text, title, out, form, code); return; }
+    var btn = f.querySelector("[type=submit]");
+    out.hidden = false; btn.disabled = true;
+    try{
+      var links = await uploadPics(pics, code, out);
+      sendMessage(typ, name, tour, text + links, title, out, form, code, f._clearPics);
+    }catch(e){
+      if (e.reason === "code"){ out.textContent = "Der Zugangscode stimmt nicht. Bitte prüfen und nochmal senden."; return; }
+      out.innerHTML = (e.reason === "limit" ? "Heute gehen keine Bilder mehr." : "Das Bild ließ sich nicht hochladen. Bitte nochmal senden.") +
+        ' <button type="button" class="linkish">Ohne Bild senden</button>';
+      out.querySelector("button").addEventListener("click", function(){ sendMessage(typ, name, tour, text, title, out, form, code, f._clearPics); });
+    }finally{ btn.disabled = false; }
+  }
+  function sendMessage(typ, name, tour, text, title, out, form, code, done){
     var body = new URLSearchParams();
     body.append(INBOX_FIELDS.typ, typ);
     body.append(INBOX_FIELDS.name, name || "");
@@ -990,6 +1086,7 @@
         '<button type="button" class="linkish" data-also-share>Zusätzlich per Messenger schicken</button>';
       out.querySelector("[data-also-share]").addEventListener("click", function(){ shareText(title, text, out); });
       if (form){ form.reset(); fillCodes(form); }
+      if (done) done();
     }, function(){
       showFallback(out, title, text, "Senden hat nicht geklappt (keine Verbindung?). Du kannst es stattdessen schicken über:");
     });
@@ -1083,6 +1180,9 @@
       "Warum: " + (document.getElementById("s-notiz").value.trim() || "–");
     sendToInbox("Quelle", von, "", text, "Gravel Kompass – Quellen-Vorschlag", document.getElementById("source-result"), document.getElementById("source-form"), takeCode(document.getElementById("source-form")));
   });
+
+  setupPics(document.getElementById("request-form"), document.getElementById("f-stil"));
+  setupPics(document.getElementById("check-form"), document.getElementById("k-text"));
 
   // Checklist comment -> message text
   document.getElementById("check-form").addEventListener("submit", function(ev){
