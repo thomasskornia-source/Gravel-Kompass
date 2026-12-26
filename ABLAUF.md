@@ -18,8 +18,14 @@ bearbeiten**; gesperrte/leere nicht anfassen, nur ihre Anzahl berichten. `admin`
   fast sicher bei uns.
 - **Löschen** (nur `admin`): Tourdatei entfernen, ID aus `tourIds` in `requests.json` nehmen; Commit „🗑️ Tour gelöscht: …“.
 - **Kommentar zur Checkliste** → nichts ändern; Vorschlag wörtlich mit Namen und kurzer Einschätzung berichten.
-- **Quelle** → prüfen, bei Eignung alphabetisch in `data/sources.json`.
+- **Quelle** → prüfen, bei Eignung alphabetisch in `data/sources.json` (`rang` setzen, siehe unten).
 Danach Zeitstempel in `data/eingang-erledigt.json`.
+
+## Welche Quelle zählt (`rang` in `data/sources.json`)
+Ziel ist eine bessere Grundlage als Komoot. Zur Region der Anfrage passende Quellen heraussuchen und in dieser Reihenfolge
+nutzen: 1. `offiziell` (Land, Region, Stadt, Radweg, EuroVelo) – 2. `veranstalter` (feste, gepflegte Route) –
+3. `redaktion` (Magazin, Blog, Sammlung) – 4. `nutzer` (Komoot u. Ä.). `nutzer`-Touren sind oft fehlerhaft: nie alleinige
+Grundlage, nur zum Gegenprüfen. Offizielle Radwege sind nicht immer fertig gebaut – Verlauf immer mit `tour-fertig.py` prüfen.
 
 ## Widersprüche und Lücken in der Anfrage
 **Jede freigegebene Anfrage wird zu einer Tour** – nie wegen eines Widerspruchs abbrechen, nie auf eine Rückfrage

@@ -1,408 +1,1082 @@
 [
   {
+    "name": "Abruzzo Trail (MAGS)",
+    "url": "https://abruzzotrail.it/mags/",
+    "region": "Italien (Abruzzen)",
+    "art": "Bikepacking-Route des Veranstalters",
+    "notiz": "Mehrere Strecken von 200 bis 480 km, eigene Gravel-Variante über L’Aquila; GPX für Teilnehmer",
+    "rang": "veranstalter"
+  },
+  {
     "name": "ADFC Radtourismus",
     "url": "https://www.adfc-radtourismus.de/",
     "region": "Deutschland",
     "art": "Offizielle Qualitätsradrouten",
-    "notiz": "Geprüfte deutsche Radfernwege (ADFC-Qualitätsradrouten)"
+    "notiz": "Geprüfte deutsche Radfernwege (ADFC-Qualitätsradrouten)",
+    "rang": "offiziell"
   },
   {
     "name": "AF3V – Véloroutes et Voies Vertes",
     "url": "https://www.af3v.org/",
     "region": "Frankreich",
     "art": "Radfahrverband (Véloroutes und Voies Vertes)",
-    "notiz": "Detaillierte Beschreibungen von Voies Vertes, Bahntrassen- und Treppelwegen"
+    "notiz": "Detaillierte Beschreibungen von Voies Vertes, Bahntrassen- und Treppelwegen",
+    "rang": "offiziell"
   },
   {
     "name": "Alsace à Vélo",
     "url": "https://www.alsaceavelo.fr/",
     "region": "Frankreich (Elsass)",
     "art": "Regionales Radnetz-Portal",
-    "notiz": "Rund 2.500 km Radwege im Elsass"
+    "notiz": "Rund 2.500 km Radwege im Elsass",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Aostatal – Touren per Rad",
+    "url": "https://www.lovevda.it/it/itinerari/in-bici",
+    "region": "Italien (Aostatal)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Touren auf Straßen und Wegen",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Appennino Bike Tour (Vivi Appennino)",
+    "url": "https://viviappennino.com/abt",
+    "region": "Italien (Apennin, Ligurien–Sizilien)",
+    "art": "Offizielle Seite des Radwegs",
+    "notiz": "43 Etappen auf ruhigen Nebenstraßen; lange Etappen mit viel Anstieg",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Apulien – Radtourismus (Italia.it)",
+    "url": "https://www.italia.it/it/puglia/cosa-fare/cicloturismo-in-puglia-tappe-e-percorsi",
+    "region": "Italien (Apulien)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Touren vom Gargano bis zum Salento, auch Ciclovia dell’Acquedotto",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Asiago Loop",
+    "url": "https://bikepacking.com/routes/asiago-loop/",
+    "region": "Italien (Venetien, Asiago)",
+    "art": "Feste Route (bikepacking.com)",
+    "notiz": "Runde auf der Hochebene von Asiago mit GPX",
+    "rang": "veranstalter"
+  },
+  {
+    "name": "Basilicata in bici (Ebas)",
+    "url": "https://www.ebas.it/basilicata-in-bici/",
+    "region": "Italien (Basilikata)",
+    "art": "Lokale Tourensammlung",
+    "notiz": "Gravel, Straße und MTB mit vielen GPX-Dateien",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Basilikata – Strade dei Briganti (Italia.it)",
+    "url": "https://www.italia.it/it/basilicata/cosa-fare/le-strade-dei-briganti-viaggio-in-bicicletta-tra-storia-e-mito-in-basilicata",
+    "region": "Italien (Basilikata)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Mehrtägige Radroute auf den Spuren der Briganten",
+    "rang": "offiziell"
   },
   {
     "name": "Bicitalia (FIAB)",
-    "url": "https://bicitalia.it/focus/bicitalia/",
+    "url": "https://bicitalia.it/",
     "region": "Italien",
     "art": "Nationales Radnetz (Projekt des Radfahrerverbands FIAB)",
-    "notiz": "20 Routen, rund 18.000 km durch alle Regionen Italiens"
+    "notiz": "20 Routen, rund 18.000 km durch alle Regionen Italiens",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Bike in Umbria – Gravel",
+    "url": "https://www.bikeinumbria.it/it/gravel",
+    "region": "Italien (Umbrien)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Eigenes Radportal der Region mit eigenem Gravel-Bereich",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Bike to Coast Abruzzen (Italia.it)",
+    "url": "https://www.italia.it/it/abruzzo/cosa-fare/ciclovia-bike-to-coast-in-abruzzo",
+    "region": "Italien (Abruzzen)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "131 km Küstenradweg Martinsicuro–San Salvo über die Trabocchi-Küste",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Bikeitalia.it",
+    "url": "https://www.bikeitalia.it/",
+    "region": "Italien",
+    "art": "Radmagazin",
+    "notiz": "Reiseberichte und Routen aus ganz Italien",
+    "rang": "redaktion"
   },
   {
     "name": "Bikepackers",
     "url": "https://www.bikepackers.de/",
     "region": "Deutschland",
     "art": "Routen-Blog (DE)",
-    "notiz": "Aktiv gepflegter Bikepacking-/Gravel-Blog (Sara Hallbauer) mit Tourenberichten, Ausrüstungstests und Packlisten; GPX zu einzelnen Touren teils kostenpflichtig oder über Komoot"
+    "notiz": "Aktiv gepflegter Bikepacking-/Gravel-Blog (Sara Hallbauer) mit Tourenberichten, Ausrüstungstests und Packlisten; GPX zu einzelnen Touren teils kostenpflichtig oder über Komoot",
+    "rang": "redaktion"
   },
   {
     "name": "Bikepacking Europe",
     "url": "https://www.bikepackingeurope.cc/",
     "region": "Europa (u. a. Baden-Württemberg, Frankreich, Niederlande, Dolomiten)",
     "art": "Routenarchiv mit Tagesetappen",
-    "notiz": "Komplett abgefahrene Mehrtagesrouten mit Unterkunftstipps; GPX kostenlos ohne Konto, als Gesamtdatei und pro Tag"
+    "notiz": "Komplett abgefahrene Mehrtagesrouten mit Unterkunftstipps; GPX kostenlos ohne Konto, als Gesamtdatei und pro Tag",
+    "rang": "redaktion"
   },
   {
     "name": "Bikepacking-Adventures.com",
     "url": "https://bikepacking-adventures.com/bikepacking-routen/",
     "region": "Deutschland / Europa / weltweit",
     "art": "Routen-Blog (DE)",
-    "notiz": "Erfahrungsberichte + Routenvorschläge"
+    "notiz": "Erfahrungsberichte + Routenvorschläge",
+    "rang": "redaktion"
   },
   {
     "name": "bikepacking.com",
     "url": "https://bikepacking.com/locations/europe/",
     "region": "Weltweit, starker Europa-Fokus",
     "art": "Routenarchiv + Magazin",
-    "notiz": "Größte kuratierte Bikepacking-Routendatenbank, viele Gravel-Strecken inkl. GPX"
+    "notiz": "Größte kuratierte Bikepacking-Routendatenbank, viele Gravel-Strecken inkl. GPX",
+    "rang": "redaktion"
+  },
+  {
+    "name": "bikepacking.com – Italien",
+    "url": "https://bikepacking.com/locations/italy/",
+    "region": "Italien",
+    "art": "Redaktionelles Routenarchiv",
+    "notiz": "Geprüfte Bikepacking-Routen mit GPX und Wegbeschreibung",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Bikepacking.it",
+    "url": "https://www.bikepacking.it/category/itinerari/",
+    "region": "Italien",
+    "art": "Radmagazin",
+    "notiz": "Selbst gefahrene Bikepacking-Touren in Italien und im Ausland",
+    "rang": "redaktion"
   },
   {
     "name": "Bodensee-Radweg",
     "url": "https://www.bodensee-radweg.com/",
     "region": "Deutschland/Österreich/Schweiz",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Rund um den Bodensee, Etappen und GPX"
+    "notiz": "Rund um den Bodensee, Etappen und GPX",
+    "rang": "offiziell"
   },
   {
     "name": "Bretagne à vélo (Tourisme Bretagne)",
     "url": "https://www.tourismebretagne.com/selon-mes-envies/voyage-a-velo/",
     "region": "Frankreich (Bretagne)",
     "art": "Landestourismus – Radfahren",
-    "notiz": "10 große Routen mit 2.700 km, Voies Vertes und Treppelwege"
+    "notiz": "10 große Routen mit 2.700 km, Voies Vertes und Treppelwege",
+    "rang": "offiziell"
   },
   {
     "name": "Canal des 2 Mers à vélo",
     "url": "https://www.canaldes2mersavelo.com/",
     "region": "Frankreich (Südwesten)",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Atlantik bis Mittelmeer über Canal de Garonne und Canal du Midi, ca. 750 km"
+    "notiz": "Atlantik bis Mittelmeer über Canal de Garonne und Canal du Midi, ca. 750 km",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Ciclabile Sicilia",
+    "url": "https://ciclabilesicilia.com/",
+    "region": "Italien (Sizilien)",
+    "art": "Übersicht Radrouten",
+    "notiz": "Vier große Routen mit ehrlichem Stand, was ausgeschildert ist und was nicht",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Ciclovia Alpe Adria Radweg",
+    "url": "https://www.alpe-adria-radweg.com/",
+    "region": "Österreich / Italien (Friaul)",
+    "art": "Offizielle Seite des Radwegs",
+    "notiz": "Salzburg–Grado über Tarvisio und Udine",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Ciclovia Etruria",
+    "url": "https://www.sportoutdoor24.it/viaggi/cicloturismo/ciclovia-etruria-percorso-gravel-di-430-km-lazio/",
+    "region": "Italien (Latium, Tuscia)",
+    "art": "Magazin-Artikel zur festen Route",
+    "notiz": "430 km Gravel zu Vulkanseen und etruskischen Stätten, 9 Etappen; ausgezeichnet beim Green Road Award 2026",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Ciclovia Parchi Calabria",
+    "url": "https://www.cicloviaparchicalabria.it/",
+    "region": "Italien (Kalabrien)",
+    "art": "Offizielle Seite des Radwegs",
+    "notiz": "540 km durch die Parks Pollino, Sila, Serre und Aspromonte",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Cyclo Ergo Sum – 15 feste Routen",
+    "url": "https://www.cycloergosum.com/percorsi-permanenti-in-bici-15-idee-per-il-weekend/",
+    "region": "Italien (Mitte und Norden)",
+    "art": "Rad-Blog",
+    "notiz": "15 dauerhaft gepflegte Gravel- und Bikepacking-Routen für 1–3 Tage",
+    "rang": "redaktion"
   },
   {
     "name": "Deutsche Donau (Donauradweg)",
     "url": "https://www.deutsche-donau.de/",
     "region": "Baden-Württemberg/Bayern",
     "art": "Offizielles Portal der Deutschen Donau",
-    "notiz": "Donauradweg von Donaueschingen bis Passau"
+    "notiz": "Donauradweg von Donaueschingen bis Passau",
+    "rang": "offiziell"
   },
   {
     "name": "Elberadweg",
     "url": "https://www.elberadweg.de/",
     "region": "Deutschland/Tschechien",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Offizieller GPX-Track inkl. Umleitungen"
+    "notiz": "Offizieller GPX-Track inkl. Umleitungen",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Emilia-Romagna – Radtourismus",
+    "url": "https://www.visitemiliaromagna.com/it/cosa-fare/cicloturismo",
+    "region": "Italien (Emilia-Romagna)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "30 Radwege (Ciclovie) mit Beschreibung",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Esco a fare un giro",
+    "url": "https://escoafareungiro.it/percorsi-in-bicicletta-tracce-gpx/",
+    "region": "Italien (Piemont, Monferrato)",
+    "art": "Lokale Tourensammlung",
+    "notiz": "Von Ortskundigen geplante Gravelrouten in Monferrato, Langhe und Roero, GPX gratis",
+    "rang": "redaktion"
   },
   {
     "name": "EuroVelo",
     "url": "https://de.eurovelo.com/",
     "region": "Europa (17 Fernradwege)",
     "art": "Offizielles Fernradwegenetz",
-    "notiz": "Offizielle EuroVelo-Routen, gemischter Belag"
+    "notiz": "Offizielle EuroVelo-Routen, gemischter Belag",
+    "rang": "offiziell"
+  },
+  {
+    "name": "EuroVelo 5 – Via Romea Francigena (Italien)",
+    "url": "https://en.eurovelo.com/ev5/italy",
+    "region": "Italien (Schweizer Grenze–Rom–Apulien)",
+    "art": "Offizielle EuroVelo-Seite",
+    "notiz": "Europäischer Radfernweg mit Karte, Etappen und GPX",
+    "rang": "offiziell"
+  },
+  {
+    "name": "EuroVelo 7 – Sonnenroute (Italien)",
+    "url": "https://en.eurovelo.com/ev7/italy",
+    "region": "Italien (Südtirol–Sizilien)",
+    "art": "Offizielle EuroVelo-Seite",
+    "notiz": "Europäischer Radfernweg mit Karte und Etappen; auch als Ciclovia del Sole bekannt",
+    "rang": "offiziell"
+  },
+  {
+    "name": "EuroVelo 8 – Mittelmeerroute (Italien)",
+    "url": "https://en.eurovelo.com/ev8/italy",
+    "region": "Italien (Po-Ebene, Adria, Triest)",
+    "art": "Offizielle EuroVelo-Seite",
+    "notiz": "Europäischer Radfernweg durch die Po-Ebene mit Karte und GPX",
+    "rang": "offiziell"
+  },
+  {
+    "name": "eXtraBO – Radfahren um Bologna",
+    "url": "https://extrabo.com/cycling/",
+    "region": "Italien (Emilia-Romagna, Bologna)",
+    "art": "Offizielles Outdoor-Portal der Stadt",
+    "notiz": "Radtouren im Umland und Apennin, auf Englisch",
+    "rang": "offiziell"
   },
   {
     "name": "Fernradwege in Mecklenburg-Vorpommern",
     "url": "https://www.auf-nach-mv.de/radwandern/fernradwege",
     "region": "Mecklenburg-Vorpommern",
     "art": "Landestourismus – Radfahren",
-    "notiz": "9 Radfernwege und 21 Rundwege zwischen Ostsee und Seenplatte"
+    "notiz": "9 Radfernwege und 21 Rundwege zwischen Ostsee und Seenplatte",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Ferrara Terra e Acqua – Radfahren",
+    "url": "https://www.ferrarainfo.com/it/immergiti-nel-territorio/cicloturismo",
+    "region": "Italien (Emilia-Romagna, Ferrara)",
+    "art": "Offizielles Provinzportal",
+    "notiz": "Touren in Ferrara, am Po und im Po-Delta",
+    "rang": "offiziell"
   },
   {
     "name": "France Vélo Tourisme",
     "url": "https://www.francevelotourisme.com/",
     "region": "Frankreich",
     "art": "Offizieller nationaler Radtourismus-Führer",
-    "notiz": "Über 30.000 km beschilderte Véloroutes und Voies vertes mit Etappen und Routenplaner; GPX nicht bei jeder Route direkt"
+    "notiz": "Über 30.000 km beschilderte Véloroutes und Voies vertes mit Etappen und Routenplaner; GPX nicht bei jeder Route direkt",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Friaul-Julisch Venetien – Bike",
+    "url": "https://www.turismofvg.it/it/bike",
+    "region": "Italien (Friaul-Julisch Venetien)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Eigene Gravelrouten mit Daten, z. B. „Lost in FVG“ (434 km) und Tarvisio–Triest",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Garda Trentino – Gravel",
+    "url": "https://www.gardatrentino.it/it/outdoor/bici/gravel",
+    "region": "Italien (Trentino, Gardasee)",
+    "art": "Offizieller Tourismusverband",
+    "notiz": "Eigener Gravel-Bereich für Riva, Arco und das Ledrotal",
+    "rang": "offiziell"
   },
   {
     "name": "Gravel Club",
     "url": "https://gravel-club.com/",
     "region": "Deutschland",
     "art": "Community-Portal / Magazin (DE)",
-    "notiz": "Aktiv gepflegtes Gravel-Bike-Portal mit regionalen Tourenempfehlungen (\"Ausfahrten\") u. a. für Berlin, München, Köln; konkrete Routendetails/GPX eher auf Unterseiten, Homepage vor allem Magazin- und Community-Inhalte"
+    "notiz": "Aktiv gepflegtes Gravel-Bike-Portal mit regionalen Tourenempfehlungen (\"Ausfahrten\") u. a. für Berlin, München, Köln; konkrete Routendetails/GPX eher auf Unterseiten, Homepage vor allem Magazin- und Community-Inhalte",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Gravel Est – Hügel um Asti",
+    "url": "https://www.italia.it/it/piemonte/asti/cosa-fare/gravel-est--itinerario-in-bicicletta-tra-borghi-e-colline-astigiane",
+    "region": "Italien (Piemont, Asti)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Beschriebene Gravelroute durch Dörfer und Weinhügel, mit GPX",
+    "rang": "offiziell"
   },
   {
     "name": "GravelDeluxe",
     "url": "https://graveldeluxe.com/",
     "region": "Deutschland & Europa",
     "art": "Routen-Sammlung (DE)",
-    "notiz": "Über 2000 Gravel-/Bikepacking-Routen, deutschsprachig"
+    "notiz": "Über 2000 Gravel-/Bikepacking-Routen, deutschsprachig",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Graveloo – Italien",
+    "url": "https://graveloo.com/it/italia-in-gravel/",
+    "region": "Italien",
+    "art": "Gravel-Portal",
+    "notiz": "Vergleich bekannter Gravelrouten; Stand älter",
+    "rang": "redaktion"
   },
   {
     "name": "Gravelpackers",
     "url": "https://www.gravelpackers.at/",
     "region": "Österreich / Alpenraum",
     "art": "Community / Blog (DE)",
-    "notiz": "Österreichischer Gravel-Bikepacking-Fokus"
+    "notiz": "Österreichischer Gravel-Bikepacking-Fokus",
+    "rang": "redaktion"
   },
   {
     "name": "gravgrav.cc",
     "url": "https://gravgrav.cc/en/routes",
     "region": "Europa",
     "art": "Routenarchiv",
-    "notiz": "Kuratierte Cycling-Routen quer durch Europa"
+    "notiz": "Kuratierte Cycling-Routen quer durch Europa",
+    "rang": "nutzer"
+  },
+  {
+    "name": "Guida alle Ciclovie d’Italia",
+    "url": "https://www.dimarziotraining.it/libri/guida-alle-ciclovie-ditalia/",
+    "region": "Italien",
+    "art": "Radführer",
+    "notiz": "55 Radwege nach Regionen, mit Karten und GPX",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Italia.it – Radreisen",
+    "url": "https://www.italia.it/it/italia/cosa-fare/cicloturismo-italia",
+    "region": "Italien (alle Regionen)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Radtouren aus allen Regionen mit Etappen, viele mit GPX; gut für den Süden, wo regionale Radportale fehlen",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Kampanien – Cilento per Rad (Italia.it)",
+    "url": "https://www.italia.it/it/campania/cosa-fare/castelnuovo-cilento-pollica-in-bici",
+    "region": "Italien (Kampanien, Cilento)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Etappe Castelnuovo Cilento–Pollica",
+    "rang": "offiziell"
   },
   {
     "name": "Komoot Discover",
     "url": "https://www.komoot.com/discover",
     "region": "International",
     "art": "Community-Touren",
-    "notiz": "Kein API-Zugriff, aber manuell nach beliebten Touren durchsuchbar"
+    "notiz": "Touren von Nutzern, oft fehlerhaft (gesperrte Wege, falscher Untergrund) – nur zum Gegenprüfen, nie als alleinige Grundlage",
+    "rang": "nutzer"
   },
   {
     "name": "La Loire à Vélo",
     "url": "https://www.loireavelo.fr/",
     "region": "Frankreich (Loire)",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Klassiker entlang der Loire (EuroVelo 6), Etappen und GPX"
+    "notiz": "Klassiker entlang der Loire (EuroVelo 6), Etappen und GPX",
+    "rang": "offiziell"
+  },
+  {
+    "name": "La Via Silente",
+    "url": "https://www.laviasilente.it/",
+    "region": "Italien (Kampanien, Cilento)",
+    "art": "Offizielle Seite des Radwegs",
+    "notiz": "Ausgeschilderte Runde über rund 600 km im Nationalpark Cilento, 15 Etappen",
+    "rang": "offiziell"
   },
   {
     "name": "La Vélo Francette",
     "url": "https://www.lavelofrancette.com/",
     "region": "Frankreich (Normandie bis Atlantik)",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Ouistreham/Caen quer durchs Land bis La Rochelle"
+    "notiz": "Ouistreham/Caen quer durchs Land bis La Rochelle",
+    "rang": "offiziell"
   },
   {
     "name": "La Vélodyssée",
     "url": "https://www.lavelodyssee.com/",
     "region": "Frankreich (Atlantikküste)",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Roscoff bis Hendaye, ca. 1.300 km (EuroVelo 1)"
+    "notiz": "Roscoff bis Hendaye, ca. 1.300 km (EuroVelo 1)",
+    "rang": "offiziell"
   },
   {
     "name": "La Vélomaritime",
     "url": "https://www.lavelomaritime.fr/",
     "region": "Frankreich (Ärmelkanal/Nordsee)",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Roscoff bis Dunkerque, ca. 1.500 km (EuroVelo 4)"
+    "notiz": "Roscoff bis Dunkerque, ca. 1.500 km (EuroVelo 4)",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Langhe Monferrato Roero",
+    "url": "https://www.visitlmr.it/it",
+    "region": "Italien (Piemont)",
+    "art": "Offizieller Tourismusverband",
+    "notiz": "Weinhügel von Langhe, Monferrato und Roero",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Latium – Via Francigena im Süden (Italia.it)",
+    "url": "https://www.italia.it/it/lazio/cosa-fare/ciclovia-francigena-del-sud-lazio",
+    "region": "Italien (Latium)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Von Rom Richtung Kampanien, mit GPX",
+    "rang": "offiziell"
+  },
+  {
+    "name": "LAVIA – Tracce GPX",
+    "url": "https://lavia.cc/gpx/tracce",
+    "region": "Italien",
+    "art": "Tourensammlung",
+    "notiz": "Gravel- und Radtouren mit GPX und Etappen; teils Einsendungen, daher gegenprüfen",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Life in Travel – Gravel",
+    "url": "https://www.lifeintravel.it/itinerari-gravel.html",
+    "region": "Italien / weltweit",
+    "art": "Radreise-Blog",
+    "notiz": "Selbst gefahrene Graveltouren nach Regionen mit GPX",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Ligurien – Be Active Bike",
+    "url": "https://lamialiguria.it/be-active-bike-liguria-by-bike/",
+    "region": "Italien (Ligurien)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Radgebiete in Ligurien, Schwerpunkt Mountainbike",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Lombardei – Radtourismus",
+    "url": "https://www.in-lombardia.it/visitare-la-lombardia/turismo-sportivo-lombardia/cicloturismo",
+    "region": "Italien (Lombardei)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Radtouren, Seen und Flussradwege",
+    "rang": "offiziell"
+  },
+  {
+    "name": "L’Eroica – fester Rundkurs",
+    "url": "https://www.visittuscany.com/it/itinerari-bike/eroica-in-bicicletta/",
+    "region": "Italien (Toskana, Siena)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Ganzjährige Runde über 208 km auf Strade Bianche durch Chianti, Crete und Val d’Orcia, mit GPX",
+    "rang": "offiziell"
   },
   {
     "name": "Mainradweg",
     "url": "https://www.mainradweg.com/",
     "region": "Bayern/Hessen",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Vom Fichtelgebirge bis Mainz"
+    "notiz": "Vom Fichtelgebirge bis Mainz",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Marche Outdoor – Gravel",
+    "url": "https://www.marcheoutdoor.it/PaginaDettaglio/Dettagli/gravel",
+    "region": "Italien (Marken)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Große Sammlung von Gravelrouten mit Länge, Höhenmetern und Schwierigkeit",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Marche Trail",
+    "url": "https://www.marchetrail.it/",
+    "region": "Italien (Marken)",
+    "art": "Bikepacking-Route des Veranstalters",
+    "notiz": "Bikepacking-Strecke durch die Marken",
+    "rang": "veranstalter"
+  },
+  {
+    "name": "Modena – Radtouren",
+    "url": "https://www.visitmodena.it/it/scopri-modena/natura-sport-e-benessere/pedalando",
+    "region": "Italien (Emilia-Romagna, Modena)",
+    "art": "Offizielles Stadt- und Provinzportal",
+    "notiz": "Radtouren im Gebiet Modena",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Molise Trail",
+    "url": "https://www.molisetrail.it/",
+    "region": "Italien (Molise)",
+    "art": "Bikepacking-Route des Veranstalters",
+    "notiz": "Runden von etwa 200, 300 und 400 km auf alten Hirtenwegen (Tratturi)",
+    "rang": "veranstalter"
+  },
+  {
+    "name": "Molise – Bojano–Campitello Matese (Italia.it)",
+    "url": "https://www.italia.it/it/molise/cosa-fare/bojano-campitello-matese-il-molise-in-bici",
+    "region": "Italien (Molise)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Radtour ins Matese-Gebirge",
+    "rang": "offiziell"
+  },
+  {
+    "name": "München–Venezia",
+    "url": "https://www.muenchen-venezia.info/",
+    "region": "Deutschland / Österreich / Italien",
+    "art": "Offizielle Seite des Radwegs",
+    "notiz": "Fernradweg über die Alpen nach Venedig",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Nationale touristische Radwege (Verkehrsministerium)",
+    "url": "https://mit.gov.it/connettere-litalia/ciclovie-turistiche-nazionali",
+    "region": "Italien",
+    "art": "Ministerium (MIT)",
+    "notiz": "Amtliche Übersicht der geförderten Ciclovie: Sole, VENTO, Garda, Acquedotto Pugliese, Adriatica, Tirrenica u. a.; Stand des Ausbaus beachten",
+    "rang": "offiziell"
   },
   {
     "name": "Naturpark Altmühltal – Radfahren",
     "url": "https://www.naturpark-altmuehltal.de/radfahren/",
     "region": "Bayern",
     "art": "Offizielle Seite des Naturparks",
-    "notiz": "Altmühltal-Radweg und weitere Radtouren"
+    "notiz": "Altmühltal-Radweg und weitere Radtouren",
+    "rang": "offiziell"
   },
   {
     "name": "Nederland Fietsland (LF-Routes)",
     "url": "https://www.nederlandfietsland.nl/lf-routes/",
     "region": "Niederlande",
     "art": "Offizielle nationale LF-Routen",
-    "notiz": "Haupt-LF-Routen, klassische LF-Routen und Wochenendtouren; GPX kostenlos"
+    "notiz": "Haupt-LF-Routen, klassische LF-Routen und Wochenendtouren; GPX kostenlos",
+    "rang": "offiziell"
   },
   {
     "name": "Oder-Neiße-Radweg",
     "url": "https://oder-neisse-radweg.de/",
     "region": "Brandenburg/Sachsen",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Entlang der deutsch-polnischen Grenze bis zur Ostsee"
+    "notiz": "Entlang der deutsch-polnischen Grenze bis zur Ostsee",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Padua – Radtouren",
+    "url": "https://www.turismopadova.it/en/cycling-in-padua-and-the-surrounding-area/",
+    "region": "Italien (Venetien, Padua)",
+    "art": "Offizielles Stadt- und Provinzportal",
+    "notiz": "Radtouren in Padua und Umgebung",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Piemont – Radrouten (Italia.it)",
+    "url": "https://www.italia.it/it/piemonte/cosa-fare/percorsi-bici-piemonte",
+    "region": "Italien (Piemont)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Auswahl an Radtouren im Piemont",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Piemontgravel",
+    "url": "https://piemontgravel.it/",
+    "region": "Italien (Piemont)",
+    "art": "Bikepacking-Route des Veranstalters",
+    "notiz": "Bikepacking-Trail durch den Nordwesten, mehrere Längen",
+    "rang": "veranstalter"
+  },
+  {
+    "name": "Piste-ciclabili.com",
+    "url": "https://www.piste-ciclabili.com/",
+    "region": "Italien",
+    "art": "Radweg-Verzeichnis",
+    "notiz": "Verzeichnis italienischer Radwege",
+    "rang": "redaktion"
   },
   {
     "name": "Provence à vélo",
     "url": "https://www.provence-a-velo.fr/",
     "region": "Frankreich (Provence, Luberon)",
     "art": "Regionales Radnetz-Portal",
-    "notiz": "Radrouten und VTT-Strecken in der Provence und im Luberon"
+    "notiz": "Radrouten und VTT-Strecken in der Provence und im Luberon",
+    "rang": "offiziell"
   },
   {
     "name": "QuälDich.de",
     "url": "https://www.quaeldich.de/",
     "region": "Alpen, Pyrenäen, Mitteleuropa (D/A/CH/F/I/E)",
     "art": "Pass-Datenbank & Tourenportal (Rennrad)",
-    "notiz": "Über 9.000 dokumentierte Alpenpässe mit Höhenprofilen, interaktivem Tourenplaner und geführten Rennrad-Mehrtagestouren; starker Fokus auf Bergpässe"
+    "notiz": "Über 9.000 dokumentierte Alpenpässe mit Höhenprofilen, interaktivem Tourenplaner und geführten Rennrad-Mehrtagestouren; starker Fokus auf Bergpässe",
+    "rang": "redaktion"
   },
   {
     "name": "Radfahren in Niedersachsen",
     "url": "https://www.reiseland-niedersachsen.de/erleben-entdecken/aktiv-erlebnis/radfahren",
     "region": "Niedersachsen",
     "art": "Landestourismus – Radfahren",
-    "notiz": "Radfernwege und Radregionen in Niedersachsen"
+    "notiz": "Radfernwege und Radregionen in Niedersachsen",
+    "rang": "offiziell"
   },
   {
     "name": "Radlland Bayern – Radroutenplaner (Bayernnetz für Radler)",
     "url": "https://radlland-bayern.de/radroutenplaner/",
     "region": "Bayern",
     "art": "Offizieller Radroutenplaner des Landes",
-    "notiz": "Rund 125 Routen, ca. 9.000 km, Höhenprofile und GPX"
+    "notiz": "Rund 125 Routen, ca. 9.000 km, Höhenprofile und GPX",
+    "rang": "offiziell"
   },
   {
     "name": "Radnetz Deutschland (D-Routen)",
     "url": "https://www.radnetz-deutschland.de/",
     "region": "Deutschland",
     "art": "Offizielles nationales Radnetz (Bundesamt für Logistik und Mobilität)",
-    "notiz": "14 D-Routen inkl. Radweg Deutsche Einheit und Iron Curtain Trail; GPX kostenlos pro Route"
+    "notiz": "14 D-Routen inkl. Radweg Deutsche Einheit und Iron Curtain Trail; GPX kostenlos pro Route",
+    "rang": "offiziell"
   },
   {
     "name": "Radreise-Wiki",
     "url": "https://www.radreise-wiki.de/Radfernweg",
     "region": "Deutschland / Europa",
     "art": "Community-Wiki",
-    "notiz": "Nutzergepflegte Übersicht aller Radfernwege"
+    "notiz": "Nutzergepflegte Übersicht aller Radfernwege",
+    "rang": "redaktion"
   },
   {
     "name": "Radroutenplaner Baden-Württemberg",
     "url": "https://radroutenplaner-bw.de/",
     "region": "Baden-Württemberg",
     "art": "Offizieller Radroutenplaner des Landes",
-    "notiz": "Landesnetz mit Höhenprofil und GPX-Download"
+    "notiz": "Landesnetz mit Höhenprofil und GPX-Download",
+    "rang": "offiziell"
   },
   {
     "name": "Radroutenplaner Deutschland",
     "url": "https://radroutenplaner-deutschland.de/",
     "region": "Deutschland",
     "art": "Bundesweiter Radroutenplaner",
-    "notiz": "Verbindet die Daten der Länder: fast alle Radfernwege und das D-Netz, GPX-Export"
+    "notiz": "Verbindet die Daten der Länder: fast alle Radfernwege und das D-Netz, GPX-Export",
+    "rang": "offiziell"
   },
   {
     "name": "Radroutenplaner Hessen",
     "url": "https://radroutenplaner.hessen.de/",
     "region": "Hessen",
     "art": "Offizieller Radroutenplaner des Landes",
-    "notiz": "Landesnetz mit Höhenprofil und GPX-Download"
+    "notiz": "Landesnetz mit Höhenprofil und GPX-Download",
+    "rang": "offiziell"
   },
   {
     "name": "Radroutenplaner NRW",
     "url": "https://www.radroutenplaner.nrw.de/",
     "region": "Nordrhein-Westfalen",
     "art": "Offizieller Radroutenplaner des Landes",
-    "notiz": "Radverkehrsnetz NRW, Routenplanung mit GPX"
+    "notiz": "Radverkehrsnetz NRW, Routenplanung mit GPX",
+    "rang": "offiziell"
   },
   {
     "name": "Radroutenplaner Thüringen",
     "url": "https://radroutenplaner.thueringen.de/",
     "region": "Thüringen",
     "art": "Offizieller Radroutenplaner des Landes",
-    "notiz": "Landesnetz mit Höhenprofil und GPX-Download"
+    "notiz": "Landesnetz mit Höhenprofil und GPX-Download",
+    "rang": "offiziell"
   },
   {
     "name": "Radtouren in Österreich",
     "url": "https://www.radtouren.at/",
     "region": "Österreich",
     "art": "Radfernwege-Portal der österreichischen Tourismusorganisationen",
-    "notiz": "Rund 18 große Radfernwege (z. B. Donauradweg, Alpe-Adria) mit interaktiver Karte und Höhenprofilen"
+    "notiz": "Rund 18 große Radfernwege (z. B. Donauradweg, Alpe-Adria) mit interaktiver Karte und Höhenprofilen",
+    "rang": "offiziell"
   },
   {
     "name": "Radurlaub in Schleswig-Holstein",
     "url": "https://www.sh-tourismus.de/radfahren",
     "region": "Schleswig-Holstein",
     "art": "Landestourismus – Radfahren",
-    "notiz": "Radregionen und Touren an Nord- und Ostsee"
+    "notiz": "Radregionen und Touren an Nord- und Ostsee",
+    "rang": "offiziell"
   },
   {
     "name": "Radwege in Sachsen-Anhalt",
     "url": "https://www.radwege-sachsen-anhalt.de/",
     "region": "Sachsen-Anhalt",
     "art": "Übersicht Radwege",
-    "notiz": "Flussradwege, Fernrouten und Rundkurse in Sachsen-Anhalt"
+    "notiz": "Flussradwege, Fernrouten und Rundkurse in Sachsen-Anhalt",
+    "rang": "redaktion"
   },
   {
     "name": "Reiseland Brandenburg",
     "url": "https://www.reiseland-brandenburg.de/",
     "region": "Brandenburg",
     "art": "Landestourismus – Radfahren",
-    "notiz": "Offizielles Tourismusportal, Radfernwege und Touren"
+    "notiz": "Offizielles Tourismusportal, Radfernwege und Touren",
+    "rang": "offiziell"
   },
   {
     "name": "Rheinradweg (EuroVelo 15)",
     "url": "https://de.eurovelo.com/ev15",
     "region": "Schweiz/Frankreich/Deutschland/Niederlande",
     "art": "Offizielle EuroVelo-Seite",
-    "notiz": "Karte, Etappen und GPX des Rheinradwegs"
+    "notiz": "Karte, Etappen und GPX des Rheinradwegs",
+    "rang": "offiziell"
   },
   {
     "name": "Ride with GPS – Gravel Routes",
     "url": "https://ridewithgps.com/groups/Gravel-routes",
     "region": "International",
     "art": "Community + Routenplaner",
-    "notiz": "Nutzergruppe mit Gravel-Routen, GPX-Export"
+    "notiz": "Nutzergruppe mit Gravel-Routen, GPX-Export",
+    "rang": "nutzer"
+  },
+  {
+    "name": "Rom per Rad",
+    "url": "https://www.turismoroma.it/it/pagina/roma-bicicletta",
+    "region": "Italien (Latium, Rom)",
+    "art": "Offizielles Stadtportal",
+    "notiz": "Radwege und Hinweise der Stadt Rom",
+    "rang": "offiziell"
   },
   {
     "name": "RuhrtalRadweg",
     "url": "https://www.ruhrtalradweg.de/de/",
     "region": "Nordrhein-Westfalen",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Von Winterberg bis Duisburg, GPX-Download"
+    "notiz": "Von Winterberg bis Duisburg, GPX-Download",
+    "rang": "offiziell"
   },
   {
     "name": "Sachsen Tourismus",
     "url": "https://www.sachsen-tourismus.de/",
     "region": "Sachsen",
     "art": "Landestourismus – Radfahren",
-    "notiz": "Offizielles Tourismusportal, u. a. Elberadweg und Radfernwege"
+    "notiz": "Offizielles Tourismusportal, u. a. Elberadweg und Radfernwege",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Sardegna Ciclabile",
+    "url": "https://www.sardegnaciclabile.it/",
+    "region": "Italien (Sardinien)",
+    "art": "Offizielles Radnetz der Region",
+    "notiz": "Regionales Radwegenetz und Ciclovia della Sardegna",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Sardinien – Cagliari–Olbia (Italia.it)",
+    "url": "https://www.italia.it/it/sardegna/cosa-fare/cagliari-olbia-in-bici-sardegna",
+    "region": "Italien (Sardinien)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Mehrtägige Tour quer über die Insel",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Schweiz-Meer-Radweg",
+    "url": "https://www.visitlmr.it/schweiz-meer-radweg-ciclovia-svizzera-mare",
+    "region": "Italien (Piemont, Ligurien)",
+    "art": "Offizieller Tourismusverband",
+    "notiz": "Von der Schweizer Grenze durch Langhe, Monferrato und Roero Richtung Meer",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Sibillini Bikepacking",
+    "url": "https://www.peppelee.it/sibillini_bikepacking.html",
+    "region": "Italien (Marken, Umbrien)",
+    "art": "Feste Route des Erfinders",
+    "notiz": "Mehrtagestour durch die Sibillinischen Berge; zwischen Castelluccio und Visso 25 km ohne Wasser",
+    "rang": "veranstalter"
+  },
+  {
+    "name": "Sicily Divide",
+    "url": "https://sicilydivide.it/",
+    "region": "Italien (Sizilien)",
+    "art": "Offizielle Seite der festen Route",
+    "notiz": "Trapani–Catania durchs Landesinnere, rund 460 km für Gravel oder MTB",
+    "rang": "veranstalter"
+  },
+  {
+    "name": "Simone Venturelli",
+    "url": "https://simoneventurelli.com/tracce-gpx/",
+    "region": "Italien",
+    "art": "Rad-Blog",
+    "notiz": "Selbst gefahrene Gravel- und Radtouren mit GPX gratis",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Sizilien – Ätna per Rad (Italia.it)",
+    "url": "https://www.italia.it/it/sicilia/cosa-fare/percorsi-in-bicicletta-etna",
+    "region": "Italien (Sizilien, Ätna)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Radtouren rund um den Ätna",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Strade Brute – Franciacorta Gravel",
+    "url": "https://www.stradebrute.it/",
+    "region": "Italien (Lombardei, Franciacorta)",
+    "art": "Gravel-Veranstalter",
+    "notiz": "Gravel in der Franciacorta",
+    "rang": "veranstalter"
+  },
+  {
+    "name": "Südtirol – Radfahren",
+    "url": "https://www.suedtirol.info/de/de/erlebnisse-und-events/sportliche-aktivitaeten/radfahren-und-mountainbiken",
+    "region": "Italien (Südtirol)",
+    "art": "Offizielles Landesportal",
+    "notiz": "Radwege und Touren, auf Deutsch",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Toskana – Gravel-Events und feste Routen",
+    "url": "https://www.visittuscany.com/it/idee/10-eventi-gravel-in-toscana/",
+    "region": "Italien (Toskana)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Übersicht, u. a. Terre di Pisa Bike Trail (feste Route, über 500 km)",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Toskana – Radfahren",
+    "url": "https://www.visittuscany.com/it/interessi/in-bicicletta/",
+    "region": "Italien (Toskana)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Radrouten der Region",
+    "rang": "offiziell"
   },
   {
     "name": "Tourenplaner Rheinland-Pfalz",
     "url": "https://www.rlp-tourismus.com/de/service/tourenplaner-rheinland-pfalz",
     "region": "Rheinland-Pfalz",
     "art": "Offizieller Radroutenplaner des Landes",
-    "notiz": "Rad- und Wanderrouten (Radwanderland), GPX-Download"
+    "notiz": "Rad- und Wanderrouten (Radwanderland), GPX-Download",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Trail dei Papi (Italia.it)",
+    "url": "https://www.italia.it/it/lazio/cosa-fare/trail-dei-papi-lazio",
+    "region": "Italien (Latium, Viterbo)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Gravelroute durch die Tuscia rund um Viterbo",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Trenitalia – Radwege mit Bahnanschluss",
+    "url": "https://www.trenitalia.com/it/intercity/consigli-di-viaggio/ciclovie-italiane.html",
+    "region": "Italien",
+    "art": "Bahnunternehmen",
+    "notiz": "Radrouten passend zu Intercity-Zügen; hilfreich für An- und Abreise",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Trentino – Radwege",
+    "url": "https://www.visittrentino.info/it/guida/attivita-outdoor/ciclabili",
+    "region": "Italien (Trentino)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Radwegenetz mit Bicigrill-Raststationen",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Treviso–Ostiglia (Italia.it)",
+    "url": "https://www.italia.it/it/veneto/cosa-fare/in-bici-la-treviso-ostiglia",
+    "region": "Italien (Venetien, Lombardei)",
+    "art": "Offizielles Tourismusportal Italiens",
+    "notiz": "Radweg auf alter Militärbahn, mit GPX",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Turbolince",
+    "url": "https://www.turbolince.com/percorsi-mtb/",
+    "region": "Italien",
+    "art": "Tourensammlung",
+    "notiz": "Über 1.500 MTB- und Gravelstrecken mit GPX; Alter und Qualität unterschiedlich, daher gegenprüfen",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Turin Hills (BBP Gravel)",
+    "url": "https://www.bbpgravelfirenze.it/turin-hills/",
+    "region": "Italien (Piemont, Turin)",
+    "art": "Feste Gravelroute",
+    "notiz": "Gravelroute in den Hügeln um Turin",
+    "rang": "veranstalter"
+  },
+  {
+    "name": "Tuscany Trail",
+    "url": "https://tuscanytrail.it/",
+    "region": "Italien (Toskana)",
+    "art": "Bikepacking-Route des Veranstalters",
+    "notiz": "Großes Bikepacking-Event, rund 460 km durch die Toskana",
+    "rang": "veranstalter"
   },
   {
     "name": "Urlaub im Saarland",
     "url": "https://www.urlaub.saarland/",
     "region": "Saarland",
     "art": "Landestourismus – Radfahren",
-    "notiz": "Offizielles Tourismusportal mit Radtouren"
+    "notiz": "Offizielles Tourismusportal mit Radtouren",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Val d’Orcia – Radtouren",
+    "url": "https://valdorcia.it/schede/itinerari-in-bici-in-val-dorcia/",
+    "region": "Italien (Toskana, Val d’Orcia)",
+    "art": "Gebietsportal",
+    "notiz": "Touren im Herzen des Val d’Orcia",
+    "rang": "redaktion"
   },
   {
     "name": "Veloland Schweiz (SchweizMobil)",
     "url": "https://www.schweizmobil.ch/de/veloland/nationale-routen",
     "region": "Schweiz",
     "art": "Offizielles Netz der Velorouten",
-    "notiz": "Nationale, regionale und lokale Velorouten, sehr gut beschildert; GPX-Export laut Hilfeseite möglich, Bedingungen nicht geprüft"
+    "notiz": "Nationale, regionale und lokale Velorouten, sehr gut beschildert; GPX-Export laut Hilfeseite möglich, Bedingungen nicht geprüft",
+    "rang": "offiziell"
   },
   {
     "name": "VeloPlanner",
     "url": "https://veloplanner.com/regions/eurovelo",
     "region": "Europa",
     "art": "Kartendienst / Planer",
-    "notiz": "Karten & Übersicht offizieller Radrouten inkl. EuroVelo"
+    "notiz": "Karten & Übersicht offizieller Radrouten inkl. EuroVelo",
+    "rang": "redaktion"
+  },
+  {
+    "name": "Venetien – Radfahren",
+    "url": "https://www.veneto.eu/it/esperienze/bici",
+    "region": "Italien (Venetien)",
+    "art": "Offizielles Regionalportal",
+    "notiz": "Radtouren und Radwege in Venetien",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Veneto Trail",
+    "url": "https://venetotrail.eu/",
+    "region": "Italien (Venetien)",
+    "art": "Bikepacking-Route des Veranstalters",
+    "notiz": "Jedes Jahr neue Strecke mit viel Anstieg",
+    "rang": "veranstalter"
   },
   {
     "name": "Via Allier (France Vélo Tourisme)",
     "url": "https://www.francevelotourisme.com/itineraire/via-allier",
     "region": "Frankreich (Zentralmassiv)",
     "art": "Routenseite im nationalen Portal",
-    "notiz": "V70 von Nevers bis Langogne entlang der Allier, 455 km"
+    "notiz": "V70 von Nevers bis Langogne entlang der Allier, 455 km",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Via Claudia Augusta",
+    "url": "https://www.viaclaudia.org/",
+    "region": "Deutschland / Österreich / Italien",
+    "art": "Offizielle Seite des Radwegs",
+    "notiz": "Alte Römerstraße über die Alpen nach Italien",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Via Francigena",
+    "url": "https://www.viefrancigene.org/it/",
+    "region": "Italien / Europa",
+    "art": "Offizielle Seite des Weges",
+    "notiz": "Pilgerweg Canterbury–Rom und weiter nach Süden; viel Schotter in Toskana und Latium",
+    "rang": "offiziell"
   },
   {
     "name": "ViaRhôna",
     "url": "https://www.viarhona.com/",
     "region": "Frankreich (Rhône)",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Vom Genfer See entlang der Rhône bis ans Mittelmeer (EuroVelo 17)"
+    "notiz": "Vom Genfer See entlang der Rhône bis ans Mittelmeer (EuroVelo 17)",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Visit Brescia – Outdoor",
+    "url": "https://www.visitbrescia.it/outdoor/",
+    "region": "Italien (Lombardei, Brescia)",
+    "art": "Offizielles Provinzportal",
+    "notiz": "Viele Gravel- und Radtouren rund um Gardasee, Iseosee und Franciacorta, mit GPX",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Visit Cuneese",
+    "url": "https://www.visitcuneese.it/",
+    "region": "Italien (Piemont, Cuneo)",
+    "art": "Offizielles Provinzportal",
+    "notiz": "Tourensuche mit Rad-Filter, u. a. Gardetta-Hochebene",
+    "rang": "offiziell"
   },
   {
     "name": "Visit Mosel (Moselradweg)",
     "url": "https://www.visitmosel.de/",
     "region": "Rheinland-Pfalz",
     "art": "Offizielles Reiseportal der Region",
-    "notiz": "Moselradweg und Radtouren an der Mosel"
+    "notiz": "Moselradweg und Radtouren an der Mosel",
+    "rang": "offiziell"
+  },
+  {
+    "name": "Visit Romagna – Bike",
+    "url": "https://www.visitromagna.it/bike",
+    "region": "Italien (Emilia-Romagna, Romagna)",
+    "art": "Offizielles Gebietsportal",
+    "notiz": "Radfahren zwischen Adria und Apennin",
+    "rang": "offiziell"
   },
   {
     "name": "Waymarked Trails – Cycling",
     "url": "https://cycling.waymarkedtrails.org/",
     "region": "Europa / weltweit",
     "art": "Karte aller beschilderten Radrouten (OpenStreetMap)",
-    "notiz": "Internationale, nationale, regionale und lokale Radfernwege auf einer Karte; GPX pro Route; Daten von OSM-Freiwilligen, daher nicht überall lückenlos"
+    "notiz": "Internationale, nationale, regionale und lokale Radfernwege auf einer Karte; GPX pro Route; Daten von OSM-Freiwilligen, daher nicht überall lückenlos",
+    "rang": "redaktion"
   },
   {
     "name": "Weser-Radweg",
     "url": "https://www.weserradweg-info.de/de/",
     "region": "Niedersachsen/NRW/Hessen/Bremen",
     "art": "Offizielle Seite des Radwegs",
-    "notiz": "Offizieller GPX-Track inkl. Umleitungen"
+    "notiz": "Offizieller GPX-Track inkl. Umleitungen",
+    "rang": "offiziell"
   },
   {
     "name": "Wikivoyage – Deutschland per Rad",
     "url": "https://de.wikivoyage.org/wiki/Deutschland_per_Rad",
     "region": "Deutschland / Europa",
     "art": "Freies Reise-Wiki",
-    "notiz": "Übersicht und eigene Artikel zu vielen Radfernwegen mit Etappen, Unterkünften und Tipps; Texte unter freier Lizenz"
+    "notiz": "Übersicht und eigene Artikel zu vielen Radfernwegen mit Etappen, Unterkünften und Tipps; Texte unter freier Lizenz",
+    "rang": "redaktion"
   }
 ]

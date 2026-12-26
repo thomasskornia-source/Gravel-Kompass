@@ -343,6 +343,9 @@
     <a class="card check-link" href="#checkliste"><span><b>Checkliste: Worauf wir bei jeder Tour achten</b><br><span class="sub" style="margin:0">Regeln für gute Touren – wächst mit euren Rückmeldungen</span></span><span class="arrow">→</span></a>
     <h2>Quellen-Datenbank</h2>
     <p class="sub">Websites, die Claude für die Tourenrecherche nutzt. Du kennst eine gute Seite? Unten vorschlagen – der Vorschlag geht direkt an Thomas und Claude.</p>
+    <div class="filters"><input id="source-q" type="search" placeholder="Region oder Stadt, z. B. Toskana" aria-label="Quellen durchsuchen"></div>
+    <div class="opts" id="source-chips" style="margin-bottom:8px"></div>
+    <p class="sub" id="source-count" style="margin-bottom:12px"></p>
     <div id="source-list" class="list"></div>
     <div class="card" style="margin-top:16px">
       <h3 style="font-size:18px;margin-bottom:10px">Quelle vorschlagen</h3>
@@ -889,10 +892,37 @@
     }).join("");
   }
 
+  // Sources: search + chips; "rang" says how reliable a source is (see ABLAUF.md)
+  var RANG = {offiziell: "✓ Offiziell", veranstalter: "Feste Route", redaktion: "Magazin / Blog", nutzer: "⚠ Nutzertouren"};
   function renderSources(list){
+    var q = document.getElementById("source-q"), chips = document.getElementById("source-chips"), land = "", rang = "";
+    chips.innerHTML = ["Italien", "Deutschland", "Frankreich"].map(function(l){ return '<button type="button" class="chip" data-land="' + l + '" aria-pressed="false">' + l + '</button>'; }).join("") +
+      '<button type="button" class="chip" data-rang="offiziell" aria-pressed="false">✓ Offiziell</button><button type="button" class="chip" data-rang="veranstalter" aria-pressed="false">Feste Routen</button>';
+    // German regions are listed without the country name
+    var OTHER = /Italien|Frankreich|Österreich|Schweiz|Niederlande|Europa|weltweit|International|Alpen/i;
+    function inLand(s){ return !land || (s.region || "").indexOf(land) >= 0 || (land === "Deutschland" && !OTHER.test(s.region || "")); }
+    function draw(){
+      var words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+      var hit = list.filter(function(s){
+        var t = [s.name, s.region, s.art, s.notiz].join(" ").toLowerCase();
+        return inLand(s) && (!rang || s.rang === rang) && words.every(function(w){ return t.indexOf(w) >= 0; });
+      });
+      document.getElementById("source-count").textContent = hit.length + (hit.length === 1 ? " Quelle" : " Quellen");
+      drawSources(hit);
+    }
+    q.addEventListener("input", draw);
+    chips.addEventListener("click", function(ev){
+      var b = ev.target.closest("button"); if (!b) return;
+      if (b.dataset.land) land = land === b.dataset.land ? "" : b.dataset.land; else rang = rang === b.dataset.rang ? "" : b.dataset.rang;
+      chips.querySelectorAll("button").forEach(function(x){ var on = x.dataset.land ? x.dataset.land === land : x.dataset.rang === rang; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
+      draw();
+    });
+    draw();
+  }
+  function drawSources(list){
     document.getElementById("source-list").innerHTML = list.map(function(s){
       return '<div class="item"><a class="name" href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>' +
-        '<div class="tags">' + [s.region, s.art].filter(Boolean).map(function(t){ return '<span class="tag">' + esc(t) + '</span>'; }).join("") + '</div>' +
+        '<div class="tags">' + [RANG[s.rang], s.region, s.art].filter(Boolean).map(function(t){ return '<span class="tag">' + esc(t) + '</span>'; }).join("") + '</div>' +
         (s.notiz ? '<div class="note">' + esc(s.notiz) + '</div>' : '') + '</div>';
     }).join("");
   }
