@@ -709,12 +709,16 @@
   // Printable roadbook (data/roadbook/<id>.pdf, made by tools/roadbook.py). Unlike GPX the FILE itself is shared on the
   // phone: that offers printing, "In Dateien sichern", WhatsApp – and avoids opening a PDF inside the home-screen app.
   // "GPX sichern" works the same way: the FILE goes to "In Dateien sichern", from there Komoot can import it
-  // (Komoot only takes files, not links). The red GPX button keeps sharing the web address for Hammerhead.
+  // (Komoot only takes files, not links). The stage links keep sharing the web address (Hammerhead).
   function setupRoadbook(tour, btn){ setupFile(btn, "data/roadbook/" + encodeURIComponent(tour.id) + ".pdf", "Roadbook-" + tour.id + ".pdf", "application/pdf", "PDF"); }
-  function setupGpxFile(tour, btn){ setupFile(btn, "data/gpx/" + encodeURIComponent(tour.id) + ".gpx", tour.id + ".gpx", "", "GPX"); }
-  function setupFile(btn, url, name, type, kind){
+  function setupGpxFile(tour, btn){ setupFile(btn, "data/gpx/" + encodeURIComponent(tour.id) + ".gpx", tour.id + ".gpx", "", "GPX", "GPX wird noch erstellt"); }
+  function setupFile(btn, url, name, type, kind, missing){
     var label = btn.textContent, file = null, busy = false;
-    fetch(url, {method: "HEAD", cache: "no-cache"}).then(function(r){ btn.hidden = !r.ok; }).catch(function(){});
+    fetch(url, {method: "HEAD", cache: "no-cache"}).then(function(r){
+      if (r.ok){ btn.hidden = false; btn.disabled = false; }
+      else if (missing) btn.textContent = missing;   // brand-new tour: the GitHub Action has not made the file yet
+      else btn.hidden = true;
+    }).catch(function(){ btn.disabled = false; });
     function save(){
       var a = document.createElement("a"), u = URL.createObjectURL(file);
       a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
@@ -764,8 +768,8 @@
       '</div>' +
       '<div class="tour-body">' +
         '<p>' + esc(tour.beschreibung) + '</p>' +
-        '<div class="actions"><button type="button" class="btn" data-gpx="' + esc(gpxUrl(tour.id)) + '" data-title="' + esc(tour.title) + '">GPX komplette Tour</button><button type="button" class="btn ghost" data-gpx-datei hidden>GPX sichern</button><button type="button" class="btn ghost" data-roadbook hidden>Roadbook PDF</button></div>' +
-        '<p class="sub" style="margin:0">„Komplette Tour“ = eine durchgehende Strecke; einzelne Etappen gibt es unten bei jeder Etappe. Auf dem Handy öffnet sich das Teilen-Menü – dort Hammerhead oder Garmin wählen. Für Komoot: „GPX sichern“ → In Dateien sichern, dann in Komoot unter Profil → Gespeicherte Routen importieren.</p>' +
+        '<div class="actions"><button type="button" class="btn" data-gpx-datei disabled>GPX sichern</button><button type="button" class="btn ghost" data-roadbook hidden>Roadbook PDF</button></div>' +
+        '<p class="sub" style="margin:0">„GPX sichern“ speichert die komplette Tour. Am iPhone: In Dateien sichern, dort die Datei lange drücken → Teilen → Komoot.</p>' +
         '<div class="stages" data-stages></div>' +
         (tour.quellen && tour.quellen.length ? '<div class="quellen">Quellen: ' + tour.quellen.map(function(q){ return '<a href="' + esc(safeUrl(q.url)) + '" target="_blank" rel="noopener">' + esc(q.name) + '</a>'; }).join(" · ") + '</div>' : '') +
         '<div class="comments">' +
