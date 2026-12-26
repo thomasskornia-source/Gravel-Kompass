@@ -21,17 +21,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/gpx-export.py
-      # Wasser, Läden, Unterkünfte … entlang der Strecke; fällt der Kartenserver aus, holt es der nächste Lauf nach
-      - run: python3 tools/versorgung.py
-        continue-on-error: true
-        timeout-minutes: 25
-      # Druckbares Roadbook (PDF) je Tour
-      - run: pip install -q reportlab pillow && python3 tools/roadbook.py
-        continue-on-error: true
-        timeout-minutes: 15
-      - name: Hochladen
+      # GPX sofort hochladen: Versorgung und Roadbook dauern mehrere Minuten, so lange fehlte sonst der Download
+      - name: GPX hochladen
         run: |
-          git add data/gpx data/versorgung data/roadbook
+          git add data/gpx
           if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
           git config user.name "gravel-kompass-bot"
           git config user.email "gravel-kompass-bot@users.noreply.github.com"
@@ -42,3 +35,20 @@ jobs:
           for f in $(git diff --name-only HEAD~1 HEAD -- data/gpx); do
             curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" || true
           done
+      # Wasser, Läden, Unterkünfte … entlang der Strecke; fällt der Kartenserver aus, holt es der nächste Lauf nach
+      - run: python3 tools/versorgung.py
+        continue-on-error: true
+        timeout-minutes: 25
+      # Druckbares Roadbook (PDF) je Tour
+      - run: pip install -q reportlab pillow && python3 tools/roadbook.py
+        continue-on-error: true
+        timeout-minutes: 15
+      - name: Versorgung und Roadbook hochladen
+        run: |
+          git add data/versorgung data/roadbook
+          if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
+          git config user.name "gravel-kompass-bot"
+          git config user.email "gravel-kompass-bot@users.noreply.github.com"
+          git commit -m "Versorgung und Roadbook aktualisiert"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git diff --quiet HEAD origin/main || exit 1
