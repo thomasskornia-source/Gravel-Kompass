@@ -11,17 +11,19 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: gpx
-  cancel-in-progress: false
-
+# Zwei getrennte Schritte: Die GPX-Dateien sind nach 1–2 Minuten online, auch wenn Versorgung und Roadbook einer
+# anderen Tour noch laufen.
 jobs:
   gpx:
     runs-on: ubuntu-latest
+    concurrency:
+      group: gpx-dateien
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: python3 tools/gpx-export.py
-      # GPX sofort hochladen: Versorgung und Roadbook dauern mehrere Minuten, so lange fehlte sonst der Download
       - name: GPX hochladen
         run: |
           git add data/gpx
@@ -35,6 +37,16 @@ jobs:
           for f in $(git diff --name-only HEAD~1 HEAD -- data/gpx); do
             curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" || true
           done
+  versorgung:
+    needs: gpx
+    runs-on: ubuntu-latest
+    concurrency:
+      group: versorgung-roadbook
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # mit den gerade hochgeladenen GPX-Dateien
       # Wasser, Läden, Unterkünfte … entlang der Strecke; fällt der Kartenserver aus, holt es der nächste Lauf nach
       - run: python3 tools/versorgung.py
         continue-on-error: true
