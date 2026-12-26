@@ -14,10 +14,9 @@ Unter jeder Tour stehen nur **„GPX sichern“** und **„Roadbook PDF“**. Be
 `index.html`); am Computer wird sie heruntergeladen. Komoot nimmt nur Dateien, keine Links: ein geteilter Link endet dort
 mit „Wir können diesen Link nicht öffnen“. Weg am iPhone: In Dateien sichern → Datei lange drücken → Teilen → Komoot.
 
-Die Links „GPX Etappe n“ rufen weiter `navigator.share({title, url})` mit der **Internetadresse** der festen Datei
-`data/gpx/<id>-etappe-<n>.gpx` auf (Code: `gpxUrl()` und der Klick-Handler für `[data-gpx]` in `index.html`).
-Das öffnet sofort das iOS-Teilen-Menü – genau wie „Tour teilen“ oben – und von dort geht die Tour
-zu Hammerhead & Co. Ohne Teilen-Menü (Computer) wird die Datei heruntergeladen.
+Die Links „GPX Etappe n“ machen dasselbe mit `data/gpx/<id>-etappe-<n>.gpx` (auf Wunsch von Thomas, 26.12.2026). Bis dahin
+teilten sie per `navigator.share({title, url})` die **Internetadresse** der Datei; das ging am iPhone direkt zu Hammerhead,
+aber nicht zu Komoot.
 
 Die festen Dateien erzeugt die GitHub-Aktion `.github/workflows/gpx.yml` (`tools/gpx-export.py`) nach jedem Push, der
 `data/tours/` ändert – mit den Sperren der Etappen und vereinfacht (2 m), damit sie klein bleiben.
