@@ -23,5 +23,7 @@ Ausprobiert und gescheitert (nicht wieder einbauen):
   eigener Teilen-Erweiterung (WhatsApp, Drive, Nachrichten) – Hammerhead, Komoot, Garmin fehlen.
 - **Datei im Browser öffnen** (`window.open`, Link mit `target=_blank`, auch über jsDelivr oder mit wechselnder
   Adresse): aus der Home-Bildschirm-App bleibt das Safari-Fenster weiß oder lädt beim zweiten Mal nicht mehr.
+- (Ausnahme seit 26.12.2026: Der zusätzliche Knopf „GPX sichern“ teilt die Datei selbst – für „In Dateien sichern“ und den
+  Import in Komoot. Der rote Knopf bleibt unverändert.)
 - (Nur für GPX: Der Knopf „Roadbook PDF“ teilt absichtlich die Datei selbst – zum Drucken, Sichern, Verschicken.)
 - **Menü mit mehreren Wegen** unter dem Knopf: unnötig kompliziert, von Thomas nicht gewollt.

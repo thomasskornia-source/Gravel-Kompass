@@ -708,8 +708,12 @@
 
   // Printable roadbook (data/roadbook/<id>.pdf, made by tools/roadbook.py). Unlike GPX the FILE itself is shared on the
   // phone: that offers printing, "In Dateien sichern", WhatsApp – and avoids opening a PDF inside the home-screen app.
-  function setupRoadbook(tour, btn){
-    var url = "data/roadbook/" + encodeURIComponent(tour.id) + ".pdf", name = "Roadbook-" + tour.id + ".pdf", label = btn.textContent, file = null, busy = false;
+  // "GPX sichern" works the same way: the FILE goes to "In Dateien sichern", from there Komoot can import it
+  // (Komoot only takes files, not links). The red GPX button keeps sharing the web address for Hammerhead.
+  function setupRoadbook(tour, btn){ setupFile(btn, "data/roadbook/" + encodeURIComponent(tour.id) + ".pdf", "Roadbook-" + tour.id + ".pdf", "application/pdf", "PDF"); }
+  function setupGpxFile(tour, btn){ setupFile(btn, "data/gpx/" + encodeURIComponent(tour.id) + ".gpx", tour.id + ".gpx", "", "GPX"); }
+  function setupFile(btn, url, name, type, kind){
+    var label = btn.textContent, file = null, busy = false;
     fetch(url, {method: "HEAD", cache: "no-cache"}).then(function(r){ btn.hidden = !r.ok; }).catch(function(){});
     function save(){
       var a = document.createElement("a"), u = URL.createObjectURL(file);
@@ -721,15 +725,15 @@
       if (!(touch && navigator.canShare && navigator.canShare({files: [file]}))){ save(); return; }
       navigator.share({files: [file]}).then(function(){ btn.textContent = label; }, function(e){
         // loading took too long for the tap to still count: the next tap shares at once
-        btn.textContent = e && e.name === "NotAllowedError" ? "Fertig – PDF teilen" : label;
+        btn.textContent = e && e.name === "NotAllowedError" ? "Fertig – " + kind + " sichern" : label;
       });
     }
     btn.addEventListener("click", function(){
       if (busy) return;
       if (file){ hand(); return; }
       busy = true; btn.textContent = "Lädt …";
-      fetch(url, {cache: "no-cache"}).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); }).then(function(b){
-        file = new File([b], name, {type: "application/pdf"}); busy = false; btn.textContent = label; hand();
+      fetch(url, {cache: "no-cache"}).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.arrayBuffer(); }).then(function(b){
+        file = new File([b], name, {type: type}); busy = false; btn.textContent = label; hand();
       }).catch(function(){ busy = false; btn.textContent = "Nochmal versuchen"; });
     });
   }
@@ -760,8 +764,8 @@
       '</div>' +
       '<div class="tour-body">' +
         '<p>' + esc(tour.beschreibung) + '</p>' +
-        '<div class="actions"><button type="button" class="btn" data-gpx="' + esc(gpxUrl(tour.id)) + '" data-title="' + esc(tour.title) + '">GPX komplette Tour</button><button type="button" class="btn ghost" data-roadbook hidden>Roadbook PDF</button></div>' +
-        '<p class="sub" style="margin:0">„Komplette Tour“ = eine durchgehende Strecke; einzelne Etappen gibt es unten bei jeder Etappe. Auf dem Handy öffnet sich das Teilen-Menü – dort Hammerhead, Komoot oder Garmin wählen.</p>' +
+        '<div class="actions"><button type="button" class="btn" data-gpx="' + esc(gpxUrl(tour.id)) + '" data-title="' + esc(tour.title) + '">GPX komplette Tour</button><button type="button" class="btn ghost" data-gpx-datei hidden>GPX sichern</button><button type="button" class="btn ghost" data-roadbook hidden>Roadbook PDF</button></div>' +
+        '<p class="sub" style="margin:0">„Komplette Tour“ = eine durchgehende Strecke; einzelne Etappen gibt es unten bei jeder Etappe. Auf dem Handy öffnet sich das Teilen-Menü – dort Hammerhead oder Garmin wählen. Für Komoot: „GPX sichern“ → In Dateien sichern, dann in Komoot unter Profil → Gespeicherte Routen importieren.</p>' +
         '<div class="stages" data-stages></div>' +
         (tour.quellen && tour.quellen.length ? '<div class="quellen">Quellen: ' + tour.quellen.map(function(q){ return '<a href="' + esc(safeUrl(q.url)) + '" target="_blank" rel="noopener">' + esc(q.name) + '</a>'; }).join(" · ") + '</div>' : '') +
         '<div class="comments">' +
@@ -799,6 +803,7 @@
     });
 
     setupRoadbook(tour, el.querySelector("[data-roadbook]"));
+    setupGpxFile(tour, el.querySelector("[data-gpx-datei]"));
 
     el.querySelector("[data-share]").addEventListener("click", function(){
       shareTour(tour, el.querySelector("[data-share-out]"));
