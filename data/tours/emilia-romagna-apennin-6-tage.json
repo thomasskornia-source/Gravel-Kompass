@@ -1,0 +1,601 @@
+{
+  "id": "emilia-romagna-apennin-6-tage",
+  "title": "Emilia-Romagna-Apennin-Runde ab Vignola",
+  "subtitle": "6-Tage-Gravel-Rundtour über Brisighella, Marradi, Firenzuola und Montese",
+  "createdAt": "2026-12-26",
+  "requestId": "emilia-romagna-apennin-2026-12-26",
+  "land": "Italien",
+  "region": "Emilia-Romagna und toskanischer Apennin (zwischen Vignola, Brisighella und Firenzuola)",
+  "saison": "",
+  "tage": 6,
+  "fahrradtyp": "Gravel",
+  "anspruch": "Anspruchsvoll",
+  "streckenform": "Rundtour",
+  "oberflaeche": [
+    "Asphalt",
+    "Feiner Schotter",
+    "Feld- und Waldwege"
+  ],
+  "beschreibung": "Bergige Schwester der Castelfranco-Runde: Statt durch die Po-Ebene geht es ab Brisighella durch den Apennin zurück. 6 Etappen mit 44–100 km und höchstens 1.575 Höhenmetern, zusammen rund 430 km und 8.900 Höhenmeter. Ruhige Landstraßen und Nebenstraßen überwiegen, dazu rund 40 km Schotter, Feld- und Waldwege. Bekannte Radrouten als Bausteine: Percorso Sole am Panaro, Percorso Natura Secchia, dazu Orte und Pässe der Ciclovia della Romagna Toscana. Hinweis: Die Ciclovia del Santerno ist laut Presse vom Dezember 2026 großteils nicht wiederhergestellt und wird deshalb gemieden.",
+  "quellen": [
+    {
+      "name": "Ciclovia della Romagna Toscana (Romagna Toscana Turismo)",
+      "url": "https://www.romagnatoscanaturismo.it/en/bike-paths/cycle-route-of-romagna-tuscany/"
+    },
+    {
+      "name": "Percorso Natura Secchia – destra Po (OpenStreetMap-Radroute MO3)",
+      "url": "https://www.openstreetmap.org/relation/1689930"
+    },
+    {
+      "name": "Percorso Natura Panaro (OpenStreetMap-Radroute MO12)",
+      "url": "https://www.openstreetmap.org/relation/1689852"
+    },
+    {
+      "name": "Gravel im Mugello zwischen Toskana und Romagna (Sportoutdoor24)",
+      "url": "https://www.sportoutdoor24.it/viaggi/cicloturismo/gravel-nel-mugello-tra-toscana-e-romagna"
+    },
+    {
+      "name": "Stand Ciclovia del Santerno (Il Resto del Carlino, 6.12.2026)",
+      "url": "https://www.ilrestodelcarlino.it/imola/cronaca/la-ciclovia-del-santerno-654d813a"
+    }
+  ],
+  "etappen": [
+    {
+      "von": "Vignola",
+      "nach": "Pianoro",
+      "hmPlan": 1575,
+      "text": "Aus Vignola am Panaro (Percorso Sole) nach Marano und hinauf nach Guiglia, dann über Castello di Serravalle und Savigno ins Lavino-Tal. Über Casalecchio di Reno und die Hügel am Reno nach Sasso Marconi und weiter nach Pianoro.",
+      "wegpunkte": [
+        [
+          44.4793,
+          11.011,
+          "Vignola"
+        ],
+        [
+          44.45653,
+          10.98239,
+          "Percorso Sole am Panaro"
+        ],
+        [
+          44.45584,
+          10.96891,
+          "Marano sul Panaro"
+        ],
+        [
+          44.42533,
+          10.96162,
+          "Guiglia"
+        ],
+        [
+          44.43132,
+          11.03501,
+          "Castello di Serravalle"
+        ],
+        [
+          44.39942,
+          11.07759,
+          "Savigno"
+        ],
+        [
+          44.44646,
+          11.13318,
+          "Lavino-Tal (Via Landa)"
+        ],
+        [
+          44.46492,
+          11.18458,
+          "Ponterivabella"
+        ],
+        [
+          44.47912,
+          11.22557,
+          "Gesso"
+        ],
+        [
+          44.4765,
+          11.2689,
+          "Casalecchio di Reno"
+        ],
+        [
+          44.40411,
+          11.25447,
+          "Sasso Marconi"
+        ],
+        [
+          44.38563,
+          11.34354,
+          "Pianoro"
+        ]
+      ],
+      "sperren": [
+        [
+          44.46029,
+          10.980303,
+          15
+        ],
+        [
+          44.484178,
+          11.245594,
+          15
+        ],
+        [
+          44.455782,
+          11.271197,
+          15
+        ],
+        [
+          44.444237,
+          11.271586,
+          15
+        ],
+        [
+          44.421746,
+          11.262669,
+          15
+        ],
+        [
+          44.420815,
+          11.262234,
+          15
+        ],
+        [
+          44.41422,
+          11.258457,
+          15
+        ],
+        [
+          44.412858,
+          11.25798,
+          15
+        ],
+        [
+          44.412551,
+          11.262491,
+          15
+        ],
+        [
+          44.416485,
+          11.266283,
+          15
+        ],
+        [
+          44.416623,
+          11.271404,
+          15
+        ],
+        [
+          44.416147,
+          11.271768,
+          15
+        ],
+        [
+          44.415346,
+          11.272385,
+          15
+        ],
+        [
+          44.414908,
+          11.272721,
+          15
+        ],
+        [
+          44.458362,
+          10.972067,
+          15
+        ]
+      ]
+    },
+    {
+      "von": "Pianoro",
+      "nach": "Brisighella",
+      "hmPlan": 1547,
+      "text": "Durchs Idice-Tal über Monterenzio nach Ozzano, dann durch die Weinhügel über Varignana, Castel San Pietro Terme und Dozza nach Riolo Terme und Brisighella. Mit rund 15 km unbefestigten Wegen die schotterreichste Etappe.",
+      "wegpunkte": [
+        [
+          44.38563,
+          11.34354,
+          "Pianoro"
+        ],
+        [
+          44.32865,
+          11.40697,
+          "Monterenzio"
+        ],
+        [
+          44.444,
+          11.475,
+          "Ozzano dell'Emilia"
+        ],
+        [
+          44.40482,
+          11.50706,
+          "Varignana"
+        ],
+        [
+          44.39828,
+          11.58836,
+          "Castel San Pietro Terme"
+        ],
+        [
+          44.359,
+          11.6265,
+          "Dozza"
+        ],
+        [
+          44.2758,
+          11.7279,
+          "Riolo Terme"
+        ],
+        [
+          44.22158,
+          11.77312,
+          "Brisighella"
+        ]
+      ],
+      "sperren": [
+        [
+          44.383526,
+          11.346561,
+          15
+        ],
+        [
+          44.402153,
+          11.574982,
+          15
+        ],
+        [
+          44.401962,
+          11.57571,
+          15
+        ],
+        [
+          44.398324,
+          11.598204,
+          15
+        ],
+        [
+          44.382536,
+          11.631495,
+          15
+        ],
+        [
+          44.382373,
+          11.632399,
+          15
+        ],
+        [
+          44.379979,
+          11.631335,
+          15
+        ],
+        [
+          44.313132,
+          11.73485,
+          15
+        ],
+        [
+          44.382876,
+          11.348249,
+          15
+        ],
+        [
+          44.395266,
+          11.589442,
+          15
+        ],
+        [
+          44.395088,
+          11.589482,
+          15
+        ],
+        [
+          44.39312,
+          11.589731,
+          15
+        ]
+      ]
+    },
+    {
+      "von": "Brisighella",
+      "nach": "Palazzuolo sul Senio",
+      "hmPlan": 1417,
+      "text": "Über den Hügelkamm nach Modigliana, durchs einsame Acerreta-Tal nach Marradi und auf teils geschotterten Wegen über den Passo Carnevale nach Palazzuolo sul Senio.",
+      "wegpunkte": [
+        [
+          44.22158,
+          11.77312,
+          "Brisighella"
+        ],
+        [
+          44.16031,
+          11.79432,
+          "Modigliana"
+        ],
+        [
+          44.13867,
+          11.75544,
+          "Via Marradese"
+        ],
+        [
+          44.11232,
+          11.72849,
+          "Abeto (Valle Acerreta)"
+        ],
+        [
+          44.0762,
+          11.6113,
+          "Marradi"
+        ],
+        [
+          44.0968,
+          11.57489,
+          "Passo Carnevale"
+        ],
+        [
+          44.1125,
+          11.548,
+          "Palazzuolo sul Senio"
+        ]
+      ],
+      "sperren": [
+        [
+          44.1794,
+          11.779,
+          15
+        ]
+      ],
+      "ausnahmen": [
+        {
+          "lat": 44.0703,
+          "lon": 11.5939,
+          "art": "Trail",
+          "grund": "125 m kurzer Pfad – Trails bis S1 sind bei dieser Tour erlaubt"
+        }
+      ]
+    },
+    {
+      "von": "Palazzuolo sul Senio",
+      "nach": "Castiglione dei Pepoli",
+      "hmPlan": 1568,
+      "text": "Die Pass-Etappe: über den Passo del Paretaio ins oberste Santerno-Tal, nach Firenzuola und über den Futa-Kamm nach Castiglione dei Pepoli. Fast nur Landstraße – die Schottervarianten hätten hier deutlich mehr als 1.600 Höhenmeter.",
+      "wegpunkte": [
+        [
+          44.1125,
+          11.548,
+          "Palazzuolo sul Senio"
+        ],
+        [
+          44.12608,
+          11.52021,
+          "Anstieg zum Passo del Paretaio"
+        ],
+        [
+          44.14401,
+          11.49854,
+          "Passo del Paretaio"
+        ],
+        [
+          44.15574,
+          11.47212,
+          "Tirli"
+        ],
+        [
+          44.15344,
+          11.4574,
+          "Virli"
+        ],
+        [
+          44.12298,
+          11.43605,
+          "San Pellegrino"
+        ],
+        [
+          44.118,
+          11.3805,
+          "Firenzuola"
+        ],
+        [
+          44.10303,
+          11.32286,
+          "Passstraße zur Futa"
+        ],
+        [
+          44.09242,
+          11.29516,
+          "Segalari"
+        ],
+        [
+          44.10608,
+          11.25463,
+          "Via della Futa"
+        ],
+        [
+          44.11964,
+          11.21683,
+          "Pozzere"
+        ],
+        [
+          44.12982,
+          11.18353,
+          "Ca' di Landino"
+        ],
+        [
+          44.143,
+          11.16,
+          "Castiglione dei Pepoli"
+        ]
+      ],
+      "sperren": [
+        [
+          44.0981,
+          11.2684,
+          60
+        ]
+      ]
+    },
+    {
+      "von": "Castiglione dei Pepoli",
+      "nach": "Montese",
+      "hmPlan": 1424,
+      "text": "Kurz, aber mit Anstieg: über Camugnano hinunter nach Riola am Reno und hinauf nach Montese.",
+      "wegpunkte": [
+        [
+          44.143,
+          11.16,
+          "Castiglione dei Pepoli"
+        ],
+        [
+          44.16848,
+          11.08429,
+          "Camugnano"
+        ],
+        [
+          44.229,
+          11.038,
+          "Riola"
+        ],
+        [
+          44.269,
+          10.943,
+          "Montese"
+        ]
+      ],
+      "sperren": [
+        [
+          44.16984,
+          11.087292,
+          15
+        ]
+      ]
+    },
+    {
+      "von": "Montese",
+      "nach": "Vignola",
+      "hmPlan": 1387,
+      "text": "Auf dem Höhenzug nach Pavullo und Serramazzoni, lange Abfahrt an die Secchia, auf dem geschotterten Percorso Natura Secchia nach Sassuolo und über Maranello und Castelvetro zurück nach Vignola.",
+      "wegpunkte": [
+        [
+          44.269,
+          10.943,
+          "Montese"
+        ],
+        [
+          44.3349,
+          10.83367,
+          "Pavullo nel Frignano"
+        ],
+        [
+          44.41896,
+          10.79971,
+          "Kamm bei Serramazzoni"
+        ],
+        [
+          44.4448,
+          10.7535,
+          "Hügelkamm über dem Secchia-Tal"
+        ],
+        [
+          44.4958,
+          10.72304,
+          "Percorso Natura Secchia"
+        ],
+        [
+          44.5054,
+          10.7364,
+          "Percorso Natura Secchia (Mitte)"
+        ],
+        [
+          44.53904,
+          10.76925,
+          "Percorso Natura Secchia (Nord)"
+        ],
+        [
+          44.543,
+          10.784,
+          "Sassuolo"
+        ],
+        [
+          44.525,
+          10.866,
+          "Maranello"
+        ],
+        [
+          44.50447,
+          10.94421,
+          "Castelvetro di Modena"
+        ],
+        [
+          44.4793,
+          11.011,
+          "Vignola"
+        ]
+      ],
+      "sperren": [
+        [
+          44.512396,
+          10.75158,
+          15
+        ],
+        [
+          44.515315,
+          10.754351,
+          15
+        ],
+        [
+          44.539532,
+          10.769952,
+          15
+        ],
+        [
+          44.539439,
+          10.770378,
+          15
+        ],
+        [
+          44.52206,
+          10.869487,
+          15
+        ],
+        [
+          44.505391,
+          10.94358,
+          15
+        ],
+        [
+          44.505559,
+          10.943462,
+          15
+        ],
+        [
+          44.503759,
+          10.94376,
+          15
+        ],
+        [
+          44.484334,
+          10.997624,
+          15
+        ],
+        [
+          44.503261,
+          10.949122,
+          15
+        ],
+        [
+          44.501829,
+          10.94921,
+          15
+        ]
+      ]
+    }
+  ],
+  "aenderungen": [
+    {
+      "datum": "2026-12-26",
+      "von": "Claude",
+      "kommentar": "Wunsch von Thomas (mit Bild): Castelfranco-Runde ab Brisighella durch den Apennin zurückführen, 6 Tage, höchstens 130 km und 1.600 Hm pro Tag, bekannte Radrouten, Landstraßen, Feldwege und Schotter, Trails höchstens S1.",
+      "antwort": "Die gezeichneten Tage 4 und 5 hätten 5.200 und 4.200 Hm. Damit jeder Tag unter 1.600 Hm bleibt: Start und Ziel in Vignola, Tag 1 bis Pianoro und Tag 2 bis Brisighella verlängert, die Schleifen über Fontanelice/Casola Valsenio, Rocca San Casciano und Sestola entfallen, und die Secchia wird erst unterhalb von Roteglia erreicht. Tag 4 verläuft fast nur auf Landstraße, davon rund 11 km auf der Bundesstraße Montanara."
+    }
+  ],
+  "etappeMaxKm": 130
+}

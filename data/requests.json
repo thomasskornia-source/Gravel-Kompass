@@ -458,5 +458,26 @@
     "tourIds": [
       "friaul-triest-6-tage"
     ]
+  },
+  {
+    "id": "emilia-romagna-apennin-2026-12-26",
+    "name": "Thomas",
+    "createdAt": "2026-12-26",
+    "status": "fertig",
+    "tage": 6,
+    "land": "Italien",
+    "region": "Emilia-Romagna",
+    "fahrradtyp": "Gravel",
+    "oberflaeche": [
+      "Feiner Schotter",
+      "Feld- und Waldwege"
+    ],
+    "etappenlaengeBis": 130,
+    "anspruch": "Anspruchsvoll",
+    "streckenform": "Rundtour",
+    "stil": "Castelfranco-Runde ab Brisighella durch den Apennin zurück statt durch die Ebene, höchstens 1.600 Hm pro Tag, bekannte Radrouten, Trails höchstens S1.",
+    "tourIds": [
+      "emilia-romagna-apennin-6-tage"
+    ]
   }
 ]
