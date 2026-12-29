@@ -119,7 +119,6 @@
   .stage-meta{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--ink-soft);text-align:right;white-space:nowrap;}
   .stage-gpx{grid-column:2 / 4;}
   .stage-gpx button{font:inherit;font-size:12.5px;background:none;border:none;color:var(--moss-deep);text-decoration:underline;cursor:pointer;padding:0;}
-  .text-link{font:inherit;background:none;border:none;color:var(--moss-deep);text-decoration:underline;cursor:pointer;padding:0;}
   .stage-gpx button:disabled{opacity:.5;cursor:default;text-decoration:none;}
   .quellen{font-size:13px;color:var(--ink-soft);}
   .quellen a{color:var(--ink-soft);}
@@ -694,14 +693,13 @@
     plot.addEventListener("pointerleave", hide);
   }
 
-  // Printable roadbook (data/roadbook/<id>.pdf, made by tools/roadbook.py). Unlike GPX the FILE itself is shared on the
+  // Printable roadbook (data/roadbook/<id>.pdf, made by tools/roadbook.py). The FILE itself is shared on the
   // phone: that offers printing, "In Dateien sichern", WhatsApp – and avoids opening a PDF inside the home-screen app.
-  // GPX buttons share the web address of data/gpx/<id>.gpx or <id>-etappe-<n>.gpx (made by tools/gpx-export.py): one tap,
-  // then Hammerhead (Komoot refuses links). They stay off until that file is online, a link to a missing file only gives an error
-  // in the app. The small links "Datei für Komoot" hand over the FILE instead ("In Dateien sichern").
+  // GPX buttons hand over the file data/gpx/<id>.gpx or <id>-etappe-<n>.gpx (made by tools/gpx-export.py) the same way.
+  // They stay off until that file is online.
   function setupRoadbook(tour, btn){ setupFile(btn, "data/roadbook/" + encodeURIComponent(tour.id) + ".pdf", "Roadbook-" + tour.id + ".pdf", "application/pdf", "PDF"); }
-  function setupGpxFile(id, btn, title){ setupFile(btn, "data/gpx/" + encodeURIComponent(id) + ".gpx", id + ".gpx", "", "GPX", "GPX wird noch erstellt", title); }
-  function setupFile(btn, url, name, type, kind, missing, linkTitle){
+  function setupGpxFile(id, btn){ setupFile(btn, "data/gpx/" + encodeURIComponent(id) + ".gpx", id + ".gpx", "", "GPX", "GPX wird noch erstellt"); }
+  function setupFile(btn, url, name, type, kind, missing){
     var label = btn.textContent, file = null, busy = false;
     fetch(url, {method: "HEAD", cache: "no-cache"}).then(function(r){
       if (r.ok){ btn.hidden = false; btn.disabled = false; }
@@ -723,10 +721,6 @@
     }
     btn.addEventListener("click", function(){
       if (busy) return;
-      if (linkTitle && navigator.share && window.matchMedia && matchMedia("(pointer: coarse)").matches){
-        navigator.share({title: linkTitle + " (GPX)", url: new URL(url, location.href).href}).catch(function(){});
-        return;
-      }
       if (file){ hand(); return; }
       busy = true; btn.textContent = "Lädt …";
       fetch(url, {cache: "no-cache"}).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.arrayBuffer(); }).then(function(b){
@@ -761,8 +755,7 @@
       '</div>' +
       '<div class="tour-body">' +
         '<p>' + esc(tour.beschreibung) + '</p>' +
-        '<div class="actions"><button type="button" class="btn" data-gpx-datei disabled>GPX sichern</button><button type="button" class="btn ghost" data-roadbook hidden>Roadbook PDF</button></div>' +
-        '<p class="sub" style="margin:0">Hammerhead: „GPX sichern“ antippen und Hammerhead wählen. Komoot nimmt am iPhone nur Dateien: <button type="button" class="text-link" data-gpx-speichern disabled>Datei für Komoot</button> → In Dateien sichern → dort lange drücken → Teilen → Komoot.</p>' +
+        '<div class="actions"><button type="button" class="btn" data-gpx-datei disabled>GPX herunterladen</button><button type="button" class="btn ghost" data-roadbook hidden>Roadbook PDF</button></div>' +
         '<div class="stages" data-stages></div>' +
         (tour.quellen && tour.quellen.length ? '<div class="quellen">Quellen: ' + tour.quellen.map(function(q){ return '<a href="' + esc(safeUrl(q.url)) + '" target="_blank" rel="noopener">' + esc(q.name) + '</a>'; }).join(" · ") + '</div>' : '') +
         '<div class="comments">' +
@@ -795,15 +788,13 @@
         '<div class="stage-meta" data-stage-meta>ca. ' + (e.hmPlan||0) + ' Hm</div>' +
         '<div class="stage-text">' + esc(e.text||"") + '</div>' +
         '<div class="stage-supply" data-stage-supply hidden></div>' +
-        '<div class="stage-gpx"><button type="button" data-gpx-etappe disabled>GPX Etappe ' + (i+1) + '</button> · <button type="button" data-gpx-etappe-datei disabled>Datei für Komoot</button></div>';
+        '<div class="stage-gpx"><button type="button" data-gpx-etappe disabled>GPX Etappe ' + (i+1) + '</button></div>';
       stagesEl.appendChild(row);
-      setupGpxFile(tour.etappen.length > 1 ? tour.id + "-etappe-" + (i+1) : tour.id, row.querySelector("[data-gpx-etappe]"), tour.title + " – Etappe " + (i+1));
-      setupGpxFile(tour.etappen.length > 1 ? tour.id + "-etappe-" + (i+1) : tour.id, row.querySelector("[data-gpx-etappe-datei]"));
+      setupGpxFile(tour.etappen.length > 1 ? tour.id + "-etappe-" + (i+1) : tour.id, row.querySelector("[data-gpx-etappe]"));
     });
 
     setupRoadbook(tour, el.querySelector("[data-roadbook]"));
-    setupGpxFile(tour.id, el.querySelector("[data-gpx-datei]"), tour.title);
-    setupGpxFile(tour.id, el.querySelector("[data-gpx-speichern]"));
+    setupGpxFile(tour.id, el.querySelector("[data-gpx-datei]"));
 
     el.querySelector("[data-share]").addEventListener("click", function(){
       shareTour(tour, el.querySelector("[data-share-out]"));
