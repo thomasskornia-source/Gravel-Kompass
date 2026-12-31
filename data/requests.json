@@ -502,5 +502,29 @@
     "tourIds": [
       "castelfranco-lunigiana-6-tage"
     ]
+  },
+  {
+    "id": "maremma-2026-12-31",
+    "createdAt": "2026-12-31",
+    "status": "fertig",
+    "name": "Thomas",
+    "tage": 6,
+    "land": "Italien",
+    "region": "Toskana",
+    "fahrradtyp": "Gravel",
+    "oberflaeche": [
+      "Feiner Schotter",
+      "Grober Schotter",
+      "Feld- und Waldwege",
+      "Leichte Trails",
+      "Asphalt"
+    ],
+    "etappenlaengeBis": 130,
+    "anspruch": "Anspruchsvoll",
+    "streckenform": "Rundtour",
+    "stil": "Wie der Tuscany Trail: viel Schotter, wenig Straße und wenn, dann Nebenstraßen. 6 Tage, höchstens 130 km und 1.600 Hm pro Tag, S0 bis höchstens S1.",
+    "tourIds": [
+      "maremma-6-tage"
+    ]
   }
 ]

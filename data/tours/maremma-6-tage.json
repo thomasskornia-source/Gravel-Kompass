@@ -1,0 +1,759 @@
+{
+ "id": "maremma-6-tage",
+ "title": "Maremma-Runde ab Massa Marittima",
+ "subtitle": "6-Tage-Gravel-Rundtour durch die Südtoskana, nach der Maremma Challenge",
+ "createdAt": "2026-12-31",
+ "requestId": "maremma-2026-12-31",
+ "land": "Italien",
+ "region": "Toskana (Maremma, Monte Amiata, Tuffsteinland und Küste)",
+ "saison": "",
+ "tage": 6,
+ "fahrradtyp": "Gravel",
+ "anspruch": "Anspruchsvoll",
+ "streckenform": "Rundtour",
+ "oberflaeche": [
+  "Feiner Schotter",
+  "Grober Schotter",
+  "Feld- und Waldwege",
+  "Leichte Trails",
+  "Asphalt"
+ ],
+ "beschreibung": "Gravel-Runde durch die Südtoskana im Stil des Tuscany Trail, angelehnt an die Maremma Challenge und auf 6 Tage aufgeteilt: rund 404 km und 6.700 Hm, etwa die Hälfte unbefestigt. Von Massa Marittima geht es durch die Wälder der Colline Metallifere, am Monte Amiata vorbei zu den Thermen von Saturnia, durchs Tuffsteinland und an der Küste zurück. Kein Tag hat mehr als rund 98 km oder 1.533 Hm, Trails sind höchstens S1. Trotz Umfahrungen bleiben laut Karte rund 22 km Landstraße, verteilt auf kurze Stücke; das längste sind 3,6 km bei Albinia. Berechnet mit OpenStreetMap, nicht vor Ort gefahren.",
+ "quellen": [
+  {
+   "name": "Komoot – Maremma Challenge (Scotty C)",
+   "url": "https://www.komoot.com/collection/2200524/a-tuscan-mixed-terrain-bikepacking-loop-maremma-challenge"
+  },
+  {
+   "name": "Qui Maremma Toscana – Maremma Challenge Bikepacking",
+   "url": "https://quimaremmatoscana.it/en/eventi/sport-e-tempo-libero/maremma-challenge-bikepacking---massa-marittima"
+  },
+  {
+   "name": "Bike Perfect – The Maremma Challenge",
+   "url": "https://www.bikeperfect.com/news/the-maremma-challenge-500-km-of-gravel-and-mtb-bikepacking-heaven-in-tuscany"
+  },
+  {
+   "name": "Visit Tuscany – Alberese, Parco della Maremma und Ponte Gigi della Barca",
+   "url": "https://www.visittuscany.com/it/itinerari-bike/alberese-il-parco-della-maremma-e-il-ponte-di-gigi-della-barca/"
+  }
+ ],
+ "etappen": [
+  {
+   "von": "Massa Marittima",
+   "nach": "Civitella Marittima",
+   "hmPlan": 1161,
+   "text": "Hinaus nach Ghirlanda und durch die Wälder der Colline Metallifere, zum Schluss auf der alten Strada di Bagnolo nach Civitella Marittima. Der schotterreichste Tag der Runde: rund 74 % sind unbefestigt. Unterwegs gibt es wenig Einkehr, Wasser und Brotzeit mitnehmen.",
+   "wegpunkte": [
+    [
+     43.0498,
+     10.8878,
+     "Massa Marittima"
+    ],
+    [
+     43.0592,
+     10.9033,
+     "Ghirlanda"
+    ],
+    [
+     43.0508,
+     10.9337,
+     "Abzweig Perolla"
+    ],
+    [
+     43.0674,
+     11.0405,
+     "Colline Metallifere (Wald)"
+    ],
+    [
+     43.0773,
+     11.0805,
+     "Waldweg bei La Berretta"
+    ],
+    [
+     43.0651,
+     11.1714,
+     "Straße östlich von Piloni"
+    ],
+    [
+     43.0411,
+     11.2377,
+     "Strada di Bagnolo Nord"
+    ],
+    [
+     43.0189,
+     11.2623,
+     "Strada di Bagnolo Mitte"
+    ],
+    [
+     43.0052,
+     11.2708,
+     "Strada di Bagnolo Süd"
+    ],
+    [
+     42.9945,
+     11.283,
+     "Civitella Marittima"
+    ]
+   ],
+   "sperren": [
+    [
+     43.06469,
+     11.15441,
+     20
+    ],
+    [
+     43.07845,
+     11.01668,
+     20
+    ],
+    [
+     43.07952,
+     11.12333,
+     20
+    ],
+    [
+     43.07562,
+     10.99663,
+     20
+    ]
+   ],
+   "ausnahmen": [
+    {
+     "lat": 43.0438,
+     "lon": 10.9478,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 43.079,
+     "lon": 11.0188,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 43.0641,
+     "lon": 11.1723,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    }
+   ]
+  },
+  {
+   "von": "Civitella Marittima",
+   "nach": "Castel del Piano",
+   "hmPlan": 1351,
+   "text": "Hinunter ins Tal, über die Hügel nördlich von Cosole und dann stetig hinauf, unterhalb von Monticello Amiata vorbei, an den Fuß des Monte Amiata. Gut die Hälfte ist unbefestigt. Etwa 4 km Landstraße in kurzen Stücken bleiben übrig.",
+   "wegpunkte": [
+    [
+     42.9945,
+     11.283,
+     "Civitella Marittima"
+    ],
+    [
+     42.985,
+     11.2994,
+     "Mulino di Sotto"
+    ],
+    [
+     42.9791,
+     11.3294,
+     "Gello"
+    ],
+    [
+     42.9499,
+     11.3258,
+     "Strada del Cipressino"
+    ],
+    [
+     42.9308,
+     11.3535,
+     "Weg nördlich von Cosole"
+    ],
+    [
+     42.9308,
+     11.3927,
+     "Strada Santa Lucia"
+    ],
+    [
+     42.88,
+     11.4887,
+     "Straße unterhalb von Monticello Amiata"
+    ],
+    [
+     42.889,
+     11.5415,
+     "Castel del Piano"
+    ]
+   ],
+   "sperren": [
+    [
+     42.94026,
+     11.32416,
+     20
+    ],
+    [
+     42.9353,
+     11.32161,
+     20
+    ],
+    [
+     42.93036,
+     11.32077,
+     20
+    ]
+   ],
+   "ausnahmen": [
+    {
+     "lat": 42.9535,
+     "lon": 11.3458,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.9535,
+     "lon": 11.3533,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.8802,
+     "lon": 11.5127,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.8895,
+     "lon": 11.5294,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.8903,
+     "lon": 11.533,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    }
+   ]
+  },
+  {
+   "von": "Castel del Piano",
+   "nach": "Terme di Saturnia",
+   "hmPlan": 1305,
+   "text": "Am Westhang des Monte Amiata nach Süden, über Hochweiden bei Triana und weiter durch die Hügel zu den Thermalquellen von Saturnia. Kurze Etappe mit Absicht: Am Ziel wartet warmes Wasser. Der Amiata-Gipfel des Originals ist ausgelassen, weil der Tag sonst über 1.600 Hm hätte.",
+   "wegpunkte": [
+    [
+     42.8891,
+     11.5415,
+     "Castel del Piano"
+    ],
+    [
+     42.875,
+     11.548,
+     "Westhang des Monte Amiata"
+    ],
+    [
+     42.8263,
+     11.5329,
+     "Podere dei Nobili"
+    ],
+    [
+     42.7953,
+     11.5259,
+     "Abzweig westlich von Triana"
+    ],
+    [
+     42.7632,
+     11.5238,
+     "Hochweiden südlich von Triana"
+    ],
+    [
+     42.7127,
+     11.4977,
+     "Strada di Crocina Rocchette"
+    ],
+    [
+     42.6618,
+     11.5075,
+     "Terme di Saturnia"
+    ]
+   ],
+   "sperren": [
+    [
+     42.870823,
+     11.537789,
+     15
+    ]
+   ],
+   "ausnahmen": [
+    {
+     "lat": 42.7775,
+     "lon": 11.525,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    }
+   ]
+  },
+  {
+   "von": "Terme di Saturnia",
+   "nach": "Capalbio",
+   "hmPlan": 1533,
+   "text": "Durchs Tuffsteinland: über Sovana bis unterhalb von Pitigliano und danach auf Schotterwegen durch einsames Hügelland nach Capalbio. Höhenmeterreichster Tag. Rund um Sovana und Pitigliano bleiben knapp 5 km Landstraße. Ein für Räder gesperrter Weg bei Pitigliano wird umfahren.",
+   "wegpunkte": [
+    [
+     42.6618,
+     11.5075,
+     "Terme di Saturnia"
+    ],
+    [
+     42.6753,
+     11.5618,
+     "Hügel südlich von Catabbio"
+    ],
+    [
+     42.6548,
+     11.641,
+     "Sovana"
+    ],
+    [
+     42.6025,
+     11.6315,
+     "Querung der Maremmana"
+    ],
+    [
+     42.5868,
+     11.5749,
+     "Hügelland südlich der Maremmana"
+    ],
+    [
+     42.5943,
+     11.5412,
+     "Abzweig Richtung Manciano"
+    ],
+    [
+     42.5356,
+     11.4946,
+     "Straße Manciano–Capalbio Nord"
+    ],
+    [
+     42.5123,
+     11.4673,
+     "Straße Manciano–Capalbio Süd"
+    ],
+    [
+     42.454,
+     11.4215,
+     "Capalbio"
+    ]
+   ],
+   "sperren": [
+    [
+     42.66531,
+     11.6011,
+     20
+    ],
+    [
+     42.63606,
+     11.65973,
+     20
+    ],
+    [
+     42.6406,
+     11.6548,
+     15
+    ],
+    [
+     42.6397,
+     11.6532,
+     15
+    ]
+   ],
+   "ausnahmen": [
+    {
+     "lat": 42.6595,
+     "lon": 11.6316,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.6548,
+     "lon": 11.641,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.6456,
+     "lon": 11.635,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.6338,
+     "lon": 11.6591,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.5937,
+     "lon": 11.5976,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.588,
+     "lon": 11.5194,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    }
+   ]
+  },
+  {
+   "von": "Capalbio",
+   "nach": "Alberese",
+   "hmPlan": 377,
+   "text": "Hinunter ans Meer, durch den Pinienwald der Feniglia nach Orbetello, über Albinia nach Fonteblanda und durchs Hinterland zum Naturpark Maremma. Der flachste Tag. Bei Albinia führen 3,6 km über die Landstraße SR74, teils Radroute; bei Orbetello Scalo und Fonteblanda kommen je rund 400 m an der Aurelia dazu. In Orbetello Scalo wird das Rad 100 m durch eine Unterführung geschoben.",
+   "wegpunkte": [
+    [
+     42.454,
+     11.4215,
+     "Capalbio"
+    ],
+    [
+     42.4288,
+     11.3833,
+     "Strada dell’Oliveto"
+    ],
+    [
+     42.4254,
+     11.3353,
+     "Straße nördlich von La Torba"
+    ],
+    [
+     42.4207,
+     11.2992,
+     "Poggio Malabarba"
+    ],
+    [
+     42.4228,
+     11.2665,
+     "Feniglia Ost"
+    ],
+    [
+     42.43964,
+     11.20993,
+     "Orbetello"
+    ],
+    [
+     42.5643,
+     11.1649,
+     "Küstenweg bei Fonteblanda"
+    ],
+    [
+     42.6115,
+     11.1426,
+     "Strada della Valentina"
+    ],
+    [
+     42.6234,
+     11.1708,
+     "Hügel von Magliano"
+    ],
+    [
+     42.6432,
+     11.1578,
+     "Strada di Cupi"
+    ],
+    [
+     42.668,
+     11.108,
+     "Alberese"
+    ]
+   ],
+   "sperren": [
+    [
+     42.45135,
+     11.42364,
+     20
+    ],
+    [
+     42.5467,
+     11.1759,
+     60
+    ],
+    [
+     42.4513,
+     11.254,
+     50
+    ]
+   ],
+   "ausnahmen": [
+    {
+     "lat": 42.4553,
+     "lon": 11.2507,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.5238,
+     "lon": 11.2149,
+     "art": "Hauptstraße",
+     "grund": "SR74 bei Albinia, teils nationale Radroute, meist Tempo 50; kein anderer fahrbarer Weg gefunden",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.4491,
+     "lon": 11.2504,
+     "art": "Fußweg",
+     "grund": "100 m Unterführung in Orbetello Scalo, Rad schieben",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.4523,
+     "lon": 11.2529,
+     "art": "Einbahnstraße",
+     "grund": "10 m an einer Einmündung, schieben",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.6577,
+     "lon": 11.1395,
+     "art": "Einbahnstraße",
+     "grund": "19 m an einer Einmündung, schieben",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.454,
+     "lon": 11.2519,
+     "art": "Eintönig",
+     "grund": "Verbindung entlang der Küste, Nebenstraße ist hier die ruhigste Wahl",
+     "radius_m": 300
+    }
+   ]
+  },
+  {
+   "von": "Alberese",
+   "nach": "Massa Marittima",
+   "hmPlan": 965,
+   "text": "Über die Radbrücke „Gigi della Barca“ am Ombrone und auf dem Küstenradweg nach Castiglione della Pescaia, auf dem alten Dogana-Weg an Punta Ala und Scarlino vorbei nach Follonica und zum Schluss auf Schotter hinauf nach Massa Marittima. Längster Tag, lange flach. Enthält rund 2 km leichten Trail (S1) bei Punta Ala und etwa 500 m sandigen Weg bei Scarlino.",
+   "wegpunkte": [
+    [
+     42.668,
+     11.108,
+     "Alberese"
+    ],
+    [
+     42.6798,
+     11.0945,
+     "Spergolaia"
+    ],
+    [
+     42.6949,
+     11.0812,
+     "Alte Aurelia"
+    ],
+    [
+     42.7051,
+     11.0735,
+     "Strada della Trappola Ost"
+    ],
+    [
+     42.7064,
+     11.0231,
+     "Strada della Trappola West"
+    ],
+    [
+     42.72943,
+     10.97889,
+     "Il Cristo"
+    ],
+    [
+     42.7472,
+     10.9388,
+     "Pineta del Tombolo"
+    ],
+    [
+     42.764,
+     10.8836,
+     "Castiglione della Pescaia"
+    ],
+    [
+     42.7628,
+     10.8822,
+     "Castiglione della Pescaia, Hafen"
+    ],
+    [
+     42.76221,
+     10.8804,
+     "Castiglione della Pescaia, West"
+    ],
+    [
+     42.7734,
+     10.8453,
+     "Riva del Sole"
+    ],
+    [
+     42.7913,
+     10.7647,
+     "Alter Dogana-Weg Süd"
+    ],
+    [
+     42.8313,
+     10.778,
+     "Straße westlich von Pian d’Alma"
+    ],
+    [
+     42.8555,
+     10.7754,
+     "Alter Dogana-Weg bei Scarlino"
+    ],
+    [
+     42.8793,
+     10.778,
+     "Terra Rossa"
+    ],
+    [
+     42.9084,
+     10.7764,
+     "Radweg nördlich von Puntone"
+    ],
+    [
+     42.9641,
+     10.7814,
+     "Radweg bei Follonica"
+    ],
+    [
+     42.9751,
+     10.8238,
+     "Cura Nuova"
+    ],
+    [
+     43.0077,
+     10.8687,
+     "Alte Bahntrasse bei Valpiana"
+    ],
+    [
+     43.0312,
+     10.8906,
+     "Vetreta"
+    ],
+    [
+     43.0226,
+     10.9135,
+     "Strada dell’Accesa Süd"
+    ],
+    [
+     43.033,
+     10.909,
+     "Strada dell’Accesa Nord"
+    ],
+    [
+     43.0498,
+     10.8878,
+     "Massa Marittima"
+    ]
+   ],
+   "sperren": [
+    [
+     42.927744,
+     10.767853,
+     15
+    ],
+    [
+     42.928256,
+     10.76877,
+     15
+    ],
+    [
+     42.929883,
+     10.768609,
+     15
+    ],
+    [
+     42.766375,
+     10.868778,
+     15
+    ],
+    [
+     42.9332,
+     10.7669,
+     15
+    ]
+   ],
+   "ausnahmen": [
+    {
+     "lat": 42.7337,
+     "lon": 10.9737,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.7639,
+     "lon": 10.8842,
+     "art": "Hauptstraße",
+     "grund": "Ortsdurchfahrt Castiglione della Pescaia auf der nationalen Radroute, statt durch die Fußgängerzone",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.787,
+     "lon": 10.8294,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 43.0321,
+     "lon": 10.8844,
+     "art": "Hauptstraße",
+     "grund": "Kurzes Landstraßenstück, für das der Router keinen fahrbaren Nebenweg fand",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.9347,
+     "lon": 10.7695,
+     "art": "Hofeinfahrt",
+     "grund": "5 m Verbindung vom Weg zur Straße",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.7361,
+     "lon": 10.966,
+     "art": "Eintönig",
+     "grund": "Nationaler Küstenradweg durch die Pineta, bewusst statt Landstraße",
+     "radius_m": 300
+    },
+    {
+     "lat": 42.8565,
+     "lon": 10.775,
+     "art": "Sand",
+     "grund": "Rund 500 m sandiger Fahrweg auf der nationalen Radroute; die Umfahrung wäre rund 10 km länger",
+     "radius_m": 500
+    }
+   ]
+  }
+ ],
+ "aenderungen": [
+  {
+   "datum": "2026-12-31",
+   "von": "Claude",
+   "kommentar": "Maremma Challenge auf 6 Tage aufgeteilt und Landstraßen umfahren",
+   "antwort": "Gegenüber dem Original fehlen der Gipfel des Monte Amiata (Tag wäre über 1.600 Hm) und die Argentario-Schleife (rund 10 km Landstraße)."
+  }
+ ],
+ "etappeMaxKm": 130
+}
